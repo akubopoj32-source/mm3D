@@ -1,0 +1,492 @@
+NVIDIA GeForce RTX 5090
+/opt/miniforge3/envs/torch-common/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+2026/11/17 05:42:26 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+/opt/miniforge3/envs/torch-common/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+2026/11/17 05:42:33 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 126.34it/s]
+seed_42/uniform_w1_d0: 200 updates, inner match False
+2026/11/17 05:42:43 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 150.12it/s]
+seed_42/uniform_w1_d0: 600 updates, inner match False
+2026/11/17 05:43:01 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 265.50it/s]
+seed_42/uniform_w1_d0: 1200 updates, inner match False
+2026/11/17 05:43:01 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:43:07 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 264.63it/s]
+seed_42/uniform_w1_d1: 200 updates, inner match False
+2026/11/17 05:43:19 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 265.95it/s]
+seed_42/uniform_w1_d1: 600 updates, inner match False
+2026/11/17 05:43:37 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 268.24it/s]
+seed_42/uniform_w1_d1: 1200 updates, inner match False
+2026/11/17 05:43:37 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:43:43 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 257.07it/s]
+seed_42/uniform_w1_d4: 200 updates, inner match False
+2026/11/17 05:43:55 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 264.95it/s]
+seed_42/uniform_w1_d4: 600 updates, inner match False
+2026/11/17 05:44:12 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 253.42it/s]
+seed_42/uniform_w1_d4: 1200 updates, inner match False
+2026/11/17 05:44:12 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:44:18 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 266.98it/s]
+seed_42/echo_ball_w10_d0: 200 updates, inner match False
+2026/11/17 05:44:30 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 316.00it/s]
+seed_42/echo_ball_w10_d0: 600 updates, inner match False
+2026/11/17 05:44:41 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 277.65it/s]
+seed_42/echo_ball_w10_d0: 1200 updates, inner match False
+2026/11/17 05:44:42 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:44:48 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 270.19it/s]
+seed_42/echo_ball_w10_d1: 200 updates, inner match False
+2026/11/17 05:44:57 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 306.40it/s]
+seed_42/echo_ball_w10_d1: 600 updates, inner match False
+2026/11/17 05:45:08 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 313.80it/s]
+seed_42/echo_ball_w10_d1: 1200 updates, inner match False
+2026/11/17 05:45:08 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:45:11 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 311.88it/s]
+seed_42/echo_ball_w10_d4: 200 updates, inner match False
+2026/11/17 05:45:19 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 307.35it/s]
+seed_42/echo_ball_w10_d4: 600 updates, inner match False
+2026/11/17 05:45:29 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 299.69it/s]
+seed_42/echo_ball_w10_d4: 1200 updates, inner match False
+2026/11/17 05:45:29 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:45:35 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 262.41it/s]
+seed_42/echo_ball_w50_d0: 200 updates, inner match False
+2026/11/17 05:45:44 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 276.10it/s]
+seed_42/echo_ball_w50_d0: 600 updates, inner match False
+2026/11/17 05:46:02 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 264.85it/s]
+seed_42/echo_ball_w50_d0: 1200 updates, inner match False
+2026/11/17 05:46:02 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:46:08 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 267.09it/s]
+seed_42/echo_ball_w50_d1: 200 updates, inner match False
+2026/11/17 05:46:19 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 309.76it/s]
+seed_42/echo_ball_w50_d1: 600 updates, inner match False
+2026/11/17 05:46:29 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 317.02it/s]
+seed_42/echo_ball_w50_d1: 1200 updates, inner match False
+2026/11/17 05:46:30 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:46:33 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 309.13it/s]
+seed_42/echo_ball_w50_d4: 200 updates, inner match False
+2026/11/17 05:46:40 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 274.56it/s]
+seed_42/echo_ball_w50_d4: 600 updates, inner match False
+2026/11/17 05:46:59 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 264.02it/s]
+seed_42/echo_ball_w50_d4: 1200 updates, inner match False
+2026/11/17 05:46:59 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:47:05 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 309.30it/s]
+seed_42/truth_band_w50_d0: 200 updates, inner match False
+2026/11/17 05:47:12 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 306.75it/s]
+seed_42/truth_band_w50_d0: 600 updates, inner match False
+2026/11/17 05:47:23 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 311.03it/s]
+seed_42/truth_band_w50_d0: 1200 updates, inner match False
+2026/11/17 05:47:23 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:47:27 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 273.67it/s]
+seed_42/truth_band_w50_d1: 200 updates, inner match False
+2026/11/17 05:47:39 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 267.51it/s]
+seed_42/truth_band_w50_d1: 600 updates, inner match False
+2026/11/17 05:47:51 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 308.23it/s]
+seed_42/truth_band_w50_d1: 1200 updates, inner match False
+2026/11/17 05:47:51 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:47:55 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 312.39it/s]
+seed_42/truth_band_w50_d4: 200 updates, inner match False
+2026/11/17 05:48:03 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 262.57it/s]
+seed_42/truth_band_w50_d4: 600 updates, inner match False
+2026/11/17 05:48:21 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 263.85it/s]
+seed_42/truth_band_w50_d4: 1200 updates, inner match False
+2026/11/17 05:48:21 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:48:27 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 269.15it/s]
+seed_42/truth_band_w200_d0: 200 updates, inner match False
+2026/11/17 05:48:39 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 250.19it/s]
+seed_42/truth_band_w200_d0: 600 updates, inner match False
+2026/11/17 05:48:57 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 266.01it/s]
+seed_42/truth_band_w200_d0: 1200 updates, inner match False
+2026/11/17 05:48:58 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:49:03 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 299.73it/s]
+seed_42/truth_band_w200_d1: 200 updates, inner match False
+2026/11/17 05:49:11 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 277.79it/s]
+seed_42/truth_band_w200_d1: 600 updates, inner match False
+2026/11/17 05:49:28 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 314.04it/s]
+seed_42/truth_band_w200_d1: 1200 updates, inner match False
+2026/11/17 05:49:29 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:49:32 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 312.59it/s]
+seed_42/truth_band_w200_d4: 200 updates, inner match False
+2026/11/17 05:49:39 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 317.22it/s]
+seed_42/truth_band_w200_d4: 600 updates, inner match False
+2026/11/17 05:49:51 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 276.50it/s]
+seed_42/truth_band_w200_d4: 1200 updates, inner match False
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 215.01it/s]
+seed_42/geometry_original: 200 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 215.86it/s]
+seed_42/geometry_original: 600 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 197.62it/s]
+seed_42/geometry_original: 1200 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 134.64it/s]
+seed_42/geometry_fourier: 200 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 201.19it/s]
+seed_42/geometry_fourier: 600 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 190.20it/s]
+seed_42/geometry_fourier: 1200 updates, inner match True
+2026/11/17 05:50:03 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:50:07 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 277.71it/s]
+seed_43/uniform_w1_d0: 200 updates, inner match False
+2026/11/17 05:50:16 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 279.93it/s]
+seed_43/uniform_w1_d0: 600 updates, inner match False
+2026/11/17 05:50:27 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 309.93it/s]
+seed_43/uniform_w1_d0: 1200 updates, inner match False
+2026/11/17 05:50:27 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:50:31 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 310.94it/s]
+seed_43/uniform_w1_d1: 200 updates, inner match False
+2026/11/17 05:50:38 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 310.67it/s]
+seed_43/uniform_w1_d1: 600 updates, inner match False
+2026/11/17 05:50:50 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 277.27it/s]
+seed_43/uniform_w1_d1: 1200 updates, inner match False
+2026/11/17 05:50:50 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:50:56 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 262.80it/s]
+seed_43/uniform_w1_d4: 200 updates, inner match False
+2026/11/17 05:51:08 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 261.00it/s]
+seed_43/uniform_w1_d4: 600 updates, inner match False
+2026/11/17 05:51:26 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 263.80it/s]
+seed_43/uniform_w1_d4: 1200 updates, inner match False
+2026/11/17 05:51:26 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:51:32 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 260.23it/s]
+seed_43/echo_ball_w10_d0: 200 updates, inner match False
+2026/11/17 05:51:44 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 268.62it/s]
+seed_43/echo_ball_w10_d0: 600 updates, inner match False
+2026/11/17 05:52:02 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 251.57it/s]
+seed_43/echo_ball_w10_d0: 1200 updates, inner match False
+2026/11/17 05:52:03 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:52:09 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 260.47it/s]
+seed_43/echo_ball_w10_d1: 200 updates, inner match False
+2026/11/17 05:52:21 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 264.52it/s]
+seed_43/echo_ball_w10_d1: 600 updates, inner match False
+2026/11/17 05:52:39 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 260.65it/s]
+seed_43/echo_ball_w10_d1: 1200 updates, inner match False
+2026/11/17 05:52:39 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:52:46 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 260.99it/s]
+seed_43/echo_ball_w10_d4: 200 updates, inner match False
+2026/11/17 05:52:58 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 261.15it/s]
+seed_43/echo_ball_w10_d4: 600 updates, inner match False
+2026/11/17 05:53:14 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 311.16it/s]
+seed_43/echo_ball_w10_d4: 1200 updates, inner match False
+2026/11/17 05:53:14 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:53:17 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 316.52it/s]
+seed_43/echo_ball_w50_d0: 200 updates, inner match False
+2026/11/17 05:53:25 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 244.43it/s]
+seed_43/echo_ball_w50_d0: 600 updates, inner match False
+2026/11/17 05:53:39 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 317.21it/s]
+seed_43/echo_ball_w50_d0: 1200 updates, inner match False
+2026/11/17 05:53:40 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:53:43 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 299.79it/s]
+seed_43/echo_ball_w50_d1: 200 updates, inner match False
+2026/11/17 05:53:50 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 302.97it/s]
+seed_43/echo_ball_w50_d1: 600 updates, inner match False
+2026/11/17 05:54:02 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 274.85it/s]
+seed_43/echo_ball_w50_d1: 1200 updates, inner match False
+2026/11/17 05:54:02 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:54:08 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 266.49it/s]
+seed_43/echo_ball_w50_d4: 200 updates, inner match False
+2026/11/17 05:54:18 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 292.52it/s]
+seed_43/echo_ball_w50_d4: 600 updates, inner match False
+2026/11/17 05:54:30 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 269.54it/s]
+seed_43/echo_ball_w50_d4: 1200 updates, inner match False
+2026/11/17 05:54:30 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:54:36 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 265.75it/s]
+seed_43/truth_band_w50_d0: 200 updates, inner match False
+2026/11/17 05:54:47 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 309.84it/s]
+seed_43/truth_band_w50_d0: 600 updates, inner match False
+2026/11/17 05:54:59 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 263.02it/s]
+seed_43/truth_band_w50_d0: 1200 updates, inner match False
+2026/11/17 05:54:59 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:55:06 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 263.70it/s]
+seed_43/truth_band_w50_d1: 200 updates, inner match False
+2026/11/17 05:55:18 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 251.90it/s]
+seed_43/truth_band_w50_d1: 600 updates, inner match False
+2026/11/17 05:55:36 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 257.59it/s]
+seed_43/truth_band_w50_d1: 1200 updates, inner match False
+2026/11/17 05:55:36 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:55:42 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 258.89it/s]
+seed_43/truth_band_w50_d4: 200 updates, inner match False
+2026/11/17 05:55:54 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 306.27it/s]
+seed_43/truth_band_w50_d4: 600 updates, inner match False
+2026/11/17 05:56:05 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 304.12it/s]
+seed_43/truth_band_w50_d4: 1200 updates, inner match False
+2026/11/17 05:56:05 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:56:08 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 313.07it/s]
+seed_43/truth_band_w200_d0: 200 updates, inner match False
+2026/11/17 05:56:16 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 299.52it/s]
+seed_43/truth_band_w200_d0: 600 updates, inner match False
+2026/11/17 05:56:26 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 298.34it/s]
+seed_43/truth_band_w200_d0: 1200 updates, inner match False
+2026/11/17 05:56:27 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:56:30 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 314.68it/s]
+seed_43/truth_band_w200_d1: 200 updates, inner match False
+2026/11/17 05:56:38 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 307.67it/s]
+seed_43/truth_band_w200_d1: 600 updates, inner match False
+2026/11/17 05:56:48 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 309.93it/s]
+seed_43/truth_band_w200_d1: 1200 updates, inner match False
+2026/11/17 05:56:49 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:56:52 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 311.21it/s]
+seed_43/truth_band_w200_d4: 200 updates, inner match False
+2026/11/17 05:57:00 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 293.99it/s]
+seed_43/truth_band_w200_d4: 600 updates, inner match False
+2026/11/17 05:57:10 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 315.43it/s]
+seed_43/truth_band_w200_d4: 1200 updates, inner match False
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 385.77it/s]
+seed_43/geometry_original: 200 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 377.73it/s]
+seed_43/geometry_original: 600 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 372.76it/s]
+seed_43/geometry_original: 1200 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 295.10it/s]
+seed_43/geometry_fourier: 200 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 297.86it/s]
+seed_43/geometry_fourier: 600 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 277.25it/s]
+seed_43/geometry_fourier: 1200 updates, inner match True
+2026/11/17 05:57:18 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:57:21 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 315.68it/s]
+seed_44/uniform_w1_d0: 200 updates, inner match False
+2026/11/17 05:57:28 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 314.89it/s]
+seed_44/uniform_w1_d0: 600 updates, inner match False
+2026/11/17 05:57:38 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 309.91it/s]
+seed_44/uniform_w1_d0: 1200 updates, inner match False
+2026/11/17 05:57:38 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:57:42 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 311.30it/s]
+seed_44/uniform_w1_d1: 200 updates, inner match False
+2026/11/17 05:57:50 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 277.50it/s]
+seed_44/uniform_w1_d1: 600 updates, inner match False
+2026/11/17 05:58:08 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 268.02it/s]
+seed_44/uniform_w1_d1: 1200 updates, inner match False
+2026/11/17 05:58:08 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:58:14 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 266.81it/s]
+seed_44/uniform_w1_d4: 200 updates, inner match False
+2026/11/17 05:58:26 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 283.83it/s]
+seed_44/uniform_w1_d4: 600 updates, inner match False
+2026/11/17 05:58:43 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 265.11it/s]
+seed_44/uniform_w1_d4: 1200 updates, inner match False
+2026/11/17 05:58:43 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:58:49 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 263.75it/s]
+seed_44/echo_ball_w10_d0: 200 updates, inner match False
+2026/11/17 05:59:01 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 264.12it/s]
+seed_44/echo_ball_w10_d0: 600 updates, inner match False
+2026/11/17 05:59:14 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 275.21it/s]
+seed_44/echo_ball_w10_d0: 1200 updates, inner match False
+2026/11/17 05:59:14 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:59:20 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 260.73it/s]
+seed_44/echo_ball_w10_d1: 200 updates, inner match False
+2026/11/17 05:59:32 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 266.39it/s]
+seed_44/echo_ball_w10_d1: 600 updates, inner match False
+2026/11/17 05:59:46 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 315.46it/s]
+seed_44/echo_ball_w10_d1: 1200 updates, inner match False
+2026/11/17 05:59:46 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 05:59:49 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 309.61it/s]
+seed_44/echo_ball_w10_d4: 200 updates, inner match False
+2026/11/17 05:59:57 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 308.00it/s]
+seed_44/echo_ball_w10_d4: 600 updates, inner match False
+2026/11/17 06:00:08 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 310.16it/s]
+seed_44/echo_ball_w10_d4: 1200 updates, inner match False
+2026/11/17 06:00:08 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 06:00:11 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 312.25it/s]
+seed_44/echo_ball_w50_d0: 200 updates, inner match False
+2026/11/17 06:00:18 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 311.96it/s]
+seed_44/echo_ball_w50_d0: 600 updates, inner match False
+2026/11/17 06:00:30 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 278.21it/s]
+seed_44/echo_ball_w50_d0: 1200 updates, inner match False
+2026/11/17 06:00:31 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 06:00:37 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 266.77it/s]
+seed_44/echo_ball_w50_d1: 200 updates, inner match False
+2026/11/17 06:00:47 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 311.30it/s]
+seed_44/echo_ball_w50_d1: 600 updates, inner match False
+2026/11/17 06:00:58 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 309.99it/s]
+seed_44/echo_ball_w50_d1: 1200 updates, inner match False
+2026/11/17 06:00:58 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 06:01:02 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 312.25it/s]
+seed_44/echo_ball_w50_d4: 200 updates, inner match False
+2026/11/17 06:01:10 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 281.54it/s]
+seed_44/echo_ball_w50_d4: 600 updates, inner match False
+2026/11/17 06:01:28 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 260.31it/s]
+seed_44/echo_ball_w50_d4: 1200 updates, inner match False
+2026/11/17 06:01:29 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 06:01:35 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 258.88it/s]
+seed_44/truth_band_w50_d0: 200 updates, inner match False
+2026/11/17 06:01:47 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 261.62it/s]
+seed_44/truth_band_w50_d0: 600 updates, inner match False
+2026/11/17 06:02:05 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 260.60it/s]
+seed_44/truth_band_w50_d0: 1200 updates, inner match False
+2026/11/17 06:02:06 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 06:02:12 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 267.82it/s]
+seed_44/truth_band_w50_d1: 200 updates, inner match False
+2026/11/17 06:02:24 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 259.16it/s]
+seed_44/truth_band_w50_d1: 600 updates, inner match False
+2026/11/17 06:02:41 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 271.09it/s]
+seed_44/truth_band_w50_d1: 1200 updates, inner match False
+2026/11/17 06:02:41 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 06:02:47 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 266.97it/s]
+seed_44/truth_band_w50_d4: 200 updates, inner match False
+2026/11/17 06:02:59 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 263.73it/s]
+seed_44/truth_band_w50_d4: 600 updates, inner match False
+2026/11/17 06:03:17 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 248.50it/s]
+seed_44/truth_band_w50_d4: 1200 updates, inner match False
+2026/11/17 06:03:17 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 06:03:23 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 263.68it/s]
+seed_44/truth_band_w200_d0: 200 updates, inner match False
+2026/11/17 06:03:36 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 265.74it/s]
+seed_44/truth_band_w200_d0: 600 updates, inner match False
+2026/11/17 06:03:53 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 244.39it/s]
+seed_44/truth_band_w200_d0: 1200 updates, inner match False
+2026/11/17 06:03:54 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 06:04:00 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 262.13it/s]
+seed_44/truth_band_w200_d1: 200 updates, inner match False
+2026/11/17 06:04:12 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 264.93it/s]
+seed_44/truth_band_w200_d1: 600 updates, inner match False
+2026/11/17 06:04:29 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 306.74it/s]
+seed_44/truth_band_w200_d1: 1200 updates, inner match False
+2026/11/17 06:04:29 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+2026/11/17 06:04:32 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 297.67it/s]
+seed_44/truth_band_w200_d4: 200 updates, inner match False
+2026/11/17 06:04:45 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 256.97it/s]
+seed_44/truth_band_w200_d4: 600 updates, inner match False
+2026/11/17 06:05:04 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/occluding_shell/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 262.23it/s]
+seed_44/truth_band_w200_d4: 1200 updates, inner match False
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 256.03it/s]
+seed_44/geometry_original: 200 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 301.82it/s]
+seed_44/geometry_original: 600 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 207.41it/s]
+seed_44/geometry_original: 1200 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 180.64it/s]
+seed_44/geometry_fourier: 200 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 195.12it/s]
+seed_44/geometry_fourier: 600 updates, inner match True
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 180.18it/s]
+seed_44/geometry_fourier: 1200 updates, inner match True
+Finished: 51/51 successful, 0 failed.

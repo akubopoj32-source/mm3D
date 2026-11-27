@@ -1,0 +1,1521 @@
+{
+  "source_commit": "db0db5ece51e10ea8e670e3f1629c8df66f71919",
+  "source_table": "mmNorm/experiments.csv",
+  "source_table_sha256": "8aa9388f10a1302a5d680d0eb904928875834ea80e321357274a8e8f41631b01",
+  "scope": "Availability flags enumerate candidate object/experiment/condition rows. They do not identify the paper's 116 trials or their orientations. Availability was not verified remotely. Local file checks establish presence and nonzero size.",
+  "availability_by_experiment": {
+    "1": {
+      "catalog_rows": 71,
+      "los": 55,
+      "nlos": 54
+    },
+    "2": {
+      "catalog_rows": 77,
+      "los": 47,
+      "nlos": 45
+    }
+  },
+  "local_trials": [
+    {
+      "object": "004_sugar_box",
+      "orientation": "0_0_0",
+      "experiment": 2,
+      "condition": "los",
+      "experiment_info": "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/experiment_info.json",
+      "nonempty_adc_files": 115,
+      "antenna_poses": [
+        "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/los/unprocessed/radars/77_ghz/antenna_locs_1725070177.npz"
+      ],
+      "robot_records": [
+        "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/los/unprocessed/radars/77_ghz/continuous_experiment_1725070177_0_final_77.pkl"
+      ],
+      "los_camera_files": [
+        "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/los/unprocessed/camera/continuous_experiment_1725070177_camera.pkl"
+      ],
+      "los_camera_mask": "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/los/processed/camera/camera_masks.pkl",
+      "reconstructed_ply": "results/sugar_box/los/reproduced.ply",
+      "optical_reference_ply": "mmNorm_真值评估/004_sugar_box/sugar_box_optical_reference.ply",
+      "optical_reference_type": "measured LOS depth with released mask",
+      "score_report": "mmNorm_真值评估/004_sugar_box/scores.json",
+      "local_shape_fscore_15mm": 0.9979872636684595
+    },
+    {
+      "object": "004_sugar_box",
+      "orientation": "0_0_0",
+      "experiment": 2,
+      "condition": "nlos",
+      "experiment_info": "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/experiment_info.json",
+      "nonempty_adc_files": 115,
+      "antenna_poses": [
+        "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/nlos/unprocessed/radars/77_ghz/antenna_locs_1725073050.npz"
+      ],
+      "robot_records": [
+        "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/nlos/unprocessed/radars/77_ghz/continuous_experiment_1725073050_0_final_77.pkl"
+      ],
+      "los_camera_files": [
+        "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/los/unprocessed/camera/continuous_experiment_1725070177_camera.pkl"
+      ],
+      "los_camera_mask": "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/los/processed/camera/camera_masks.pkl",
+      "reconstructed_ply": "results/sugar_box/nlos/reproduced.ply",
+      "optical_reference_ply": "mmNorm_真值评估/004_sugar_box/sugar_box_optical_reference.ply",
+      "optical_reference_type": "measured LOS depth with released mask",
+      "score_report": "mmNorm_真值评估/004_sugar_box/scores.json",
+      "local_shape_fscore_15mm": 0.9979542004883523
+    },
+    {
+      "object": "031_spoon",
+      "orientation": "180_180_180",
+      "experiment": 2,
+      "condition": "los",
+      "experiment_info": "mmNorm/sample_data/031_spoon/robot_collected/180_180_180/exp2/experiment_info.json",
+      "nonempty_adc_files": 115,
+      "antenna_poses": [
+        "mmNorm/sample_data/031_spoon/robot_collected/180_180_180/exp2/los/unprocessed/radars/77_ghz/antenna_locs_1724806225.npz"
+      ],
+      "robot_records": [
+        "mmNorm/sample_data/031_spoon/robot_collected/180_180_180/exp2/los/unprocessed/radars/77_ghz/continuous_experiment_1724806225_0_final_77.pkl"
+      ],
+      "los_camera_files": [
+        "mmNorm/sample_data/031_spoon/robot_collected/180_180_180/exp2/los/unprocessed/camera/continuous_experiment_1724806225_camera.pkl"
+      ],
+      "los_camera_mask": null,
+      "reconstructed_ply": "results/los/reproduced.ply",
+      "optical_reference_ply": "mmNorm_真值评估/spoon_optical_ycb_reference.ply",
+      "optical_reference_type": "independent YCB mesh fit",
+      "score_report": "mmNorm_真值评估/scores.json",
+      "local_shape_fscore_15mm": 0.9223520741599762
+    },
+    {
+      "object": "031_spoon",
+      "orientation": "180_180_180",
+      "experiment": 2,
+      "condition": "nlos",
+      "experiment_info": "mmNorm/sample_data/031_spoon/robot_collected/180_180_180/exp2/experiment_info.json",
+      "nonempty_adc_files": 116,
+      "antenna_poses": [
+        "mmNorm/sample_data/031_spoon/robot_collected/180_180_180/exp2/nlos/unprocessed/radars/77_ghz/antenna_locs_1724808945.npz"
+      ],
+      "robot_records": [
+        "mmNorm/sample_data/031_spoon/robot_collected/180_180_180/exp2/nlos/unprocessed/radars/77_ghz/continuous_experiment_1724808945_0_final_77.pkl"
+      ],
+      "los_camera_files": [
+        "mmNorm/sample_data/031_spoon/robot_collected/180_180_180/exp2/los/unprocessed/camera/continuous_experiment_1724806225_camera.pkl"
+      ],
+      "los_camera_mask": null,
+      "reconstructed_ply": "results/nlos/reproduced.ply",
+      "optical_reference_ply": "mmNorm_真值评估/spoon_optical_ycb_reference.ply",
+      "optical_reference_type": "independent YCB mesh fit",
+      "score_report": "mmNorm_真值评估/scores.json",
+      "local_shape_fscore_15mm": 0.9270158844432095
+    }
+  ],
+  "catalog_candidates": [
+    {
+      "object_id": "2",
+      "object_name": "master_chef_can",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "2",
+      "object_name": "master_chef_can",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "3",
+      "object_name": "cracker_box",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "3",
+      "object_name": "cracker_box",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "4",
+      "object_name": "sugar_box",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "4",
+      "object_name": "sugar_box",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "5",
+      "object_name": "tomato_soup_can",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "5",
+      "object_name": "tomato_soup_can",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "6",
+      "object_name": "mustard_bottle",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "6",
+      "object_name": "mustard_bottle",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "7",
+      "object_name": "tuna_fish_can",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "7",
+      "object_name": "tuna_fish_can",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "8",
+      "object_name": "pudding_box",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "8",
+      "object_name": "pudding_box",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "9",
+      "object_name": "gelatin_box",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "9",
+      "object_name": "gelatin_box",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "10",
+      "object_name": "potted_meat_can",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "10",
+      "object_name": "potted_meat_can",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "11",
+      "object_name": "banana",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "11",
+      "object_name": "banana",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "12",
+      "object_name": "strawberry",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "12",
+      "object_name": "strawberry",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "13",
+      "object_name": "apple",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "13",
+      "object_name": "apple",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "14",
+      "object_name": "lemon",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "14",
+      "object_name": "lemon",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "15",
+      "object_name": "peach",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "15",
+      "object_name": "peach",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "16",
+      "object_name": "pear",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "16",
+      "object_name": "pear",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "17",
+      "object_name": "orange",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "17",
+      "object_name": "orange",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "18",
+      "object_name": "plum",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "18",
+      "object_name": "plum",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "21",
+      "object_name": "bleach_cleanser",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "21",
+      "object_name": "bleach_cleanser",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "22",
+      "object_name": "windex_bottle",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "22",
+      "object_name": "windex_bottle",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "23",
+      "object_name": "wine_glass",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "23",
+      "object_name": "wine_glass",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "24",
+      "object_name": "bowl",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "24",
+      "object_name": "bowl",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "25",
+      "object_name": "mug",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "25",
+      "object_name": "mug",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "26",
+      "object_name": "sponge",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "26",
+      "object_name": "sponge",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "30",
+      "object_name": "fork",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "30",
+      "object_name": "fork",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "31",
+      "object_name": "spoon",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "31",
+      "object_name": "spoon",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "32",
+      "object_name": "knife",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "32",
+      "object_name": "knife",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "33",
+      "object_name": "spatula",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "33",
+      "object_name": "spatula",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "37",
+      "object_name": "scissors",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "37",
+      "object_name": "scissors",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "38",
+      "object_name": "padlock",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "38",
+      "object_name": "padlock",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "39",
+      "object_name": "key",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "39",
+      "object_name": "key",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "40",
+      "object_name": "large_marker",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "40",
+      "object_name": "large_marker",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "41",
+      "object_name": "small_marker",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "41",
+      "object_name": "small_marker",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "42",
+      "object_name": "wrench",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "42",
+      "object_name": "wrench",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "43",
+      "object_name": "phillips_screwdriver",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "43",
+      "object_name": "phillips_screwdriver",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "44",
+      "object_name": "flat_screwdriver",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "44",
+      "object_name": "flat_screwdriver",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "46",
+      "object_name": "plastic_bolt",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "46",
+      "object_name": "plastic_bolt",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "48",
+      "object_name": "hammer",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "48",
+      "object_name": "hammer",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "49",
+      "object_name": "small_clamp",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "49",
+      "object_name": "small_clamp",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "50",
+      "object_name": "medium_clamp",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "50",
+      "object_name": "medium_clamp",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "51",
+      "object_name": "large_clamp",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "51",
+      "object_name": "large_clamp",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "52",
+      "object_name": "extra_large_clamp",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "52",
+      "object_name": "extra_large_clamp",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "53",
+      "object_name": "mini_soccer_ball",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "53",
+      "object_name": "mini_soccer_ball",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "54",
+      "object_name": "softball",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "54",
+      "object_name": "softball",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "55",
+      "object_name": "baseball",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "55",
+      "object_name": "baseball",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "57",
+      "object_name": "racquetball",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "57",
+      "object_name": "racquetball",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "58",
+      "object_name": "golf_ball",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "58",
+      "object_name": "golf_ball",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "61",
+      "object_name": "foam_brick",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "61",
+      "object_name": "foam_brick",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "63",
+      "object_name": "marbles",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "65d",
+      "object_name": "cups_d",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "65d",
+      "object_name": "cups_d",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "65f",
+      "object_name": "cups_f",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "65f",
+      "object_name": "cups_f",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "65h",
+      "object_name": "cups_h",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "65h",
+      "object_name": "cups_h",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "70",
+      "object_name": "colored_wood_blocks",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "70",
+      "object_name": "colored_wood_blocks",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "71",
+      "object_name": "nine_hole_peg_test",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "71",
+      "object_name": "nine_hole_peg_test",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "76",
+      "object_name": "timer",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "76",
+      "object_name": "timer",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "77",
+      "object_name": "rubiks_cube",
+      "experiment": 1,
+      "condition": "los",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "77",
+      "object_name": "rubiks_cube",
+      "experiment": 1,
+      "condition": "nlos",
+      "supported_by_released_pipeline": false
+    },
+    {
+      "object_id": "1",
+      "object_name": "chips_can",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "1",
+      "object_name": "chips_can",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "2",
+      "object_name": "master_chef_can",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "3",
+      "object_name": "cracker_box",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "3",
+      "object_name": "cracker_box",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "4",
+      "object_name": "sugar_box",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "4",
+      "object_name": "sugar_box",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "5",
+      "object_name": "tomato_soup_can",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "5",
+      "object_name": "tomato_soup_can",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "6",
+      "object_name": "mustard_bottle",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "6",
+      "object_name": "mustard_bottle",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "8",
+      "object_name": "pudding_box",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "8",
+      "object_name": "pudding_box",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "9",
+      "object_name": "gelatin_box",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "9",
+      "object_name": "gelatin_box",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "10",
+      "object_name": "potted_meat_can",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "11",
+      "object_name": "banana",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "11",
+      "object_name": "banana",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "12",
+      "object_name": "strawberry",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "12",
+      "object_name": "strawberry",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "13",
+      "object_name": "apple",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "13",
+      "object_name": "apple",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "14",
+      "object_name": "lemon",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "14",
+      "object_name": "lemon",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "15",
+      "object_name": "peach",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "15",
+      "object_name": "peach",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "16",
+      "object_name": "pear",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "16",
+      "object_name": "pear",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "17",
+      "object_name": "orange",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "17",
+      "object_name": "orange",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "22",
+      "object_name": "windex_bottle",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "22",
+      "object_name": "windex_bottle",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "23",
+      "object_name": "wine_glass",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "23",
+      "object_name": "wine_glass",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "24",
+      "object_name": "bowl",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "24",
+      "object_name": "bowl",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "25",
+      "object_name": "mug",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "25",
+      "object_name": "mug",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "30",
+      "object_name": "fork",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "30",
+      "object_name": "fork",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "31",
+      "object_name": "spoon",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "31",
+      "object_name": "spoon",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "32",
+      "object_name": "knife",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "32",
+      "object_name": "knife",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "33",
+      "object_name": "spatula",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "33",
+      "object_name": "spatula",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "37",
+      "object_name": "scissors",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "37",
+      "object_name": "scissors",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "38",
+      "object_name": "padlock",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "38",
+      "object_name": "padlock",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "40",
+      "object_name": "large_marker",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "40",
+      "object_name": "large_marker",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "41",
+      "object_name": "small_marker",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "41",
+      "object_name": "small_marker",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "42",
+      "object_name": "wrench",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "42",
+      "object_name": "wrench",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "43",
+      "object_name": "phillips_screwdriver",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "43",
+      "object_name": "phillips_screwdriver",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "44",
+      "object_name": "flat_screwdriver",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "44",
+      "object_name": "flat_screwdriver",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "46",
+      "object_name": "plastic_bolt",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "46",
+      "object_name": "plastic_bolt",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "48",
+      "object_name": "hammer",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "48",
+      "object_name": "hammer",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "49",
+      "object_name": "small_clamp",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "49",
+      "object_name": "small_clamp",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "50",
+      "object_name": "medium_clamp",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "50",
+      "object_name": "medium_clamp",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "51",
+      "object_name": "large_clamp",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "51",
+      "object_name": "large_clamp",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "52",
+      "object_name": "extra_large_clamp",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "52",
+      "object_name": "extra_large_clamp",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "53",
+      "object_name": "mini_soccer_ball",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "53",
+      "object_name": "mini_soccer_ball",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "54",
+      "object_name": "softball",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "54",
+      "object_name": "softball",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "55",
+      "object_name": "baseball",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "55",
+      "object_name": "baseball",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "57",
+      "object_name": "racquetball",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "57",
+      "object_name": "racquetball",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "58",
+      "object_name": "golf_ball",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "58",
+      "object_name": "golf_ball",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "61",
+      "object_name": "foam_brick",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "61",
+      "object_name": "foam_brick",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "63",
+      "object_name": "marbles",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "63",
+      "object_name": "marbles",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "70",
+      "object_name": "colored_wood_blocks",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "70",
+      "object_name": "colored_wood_blocks",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "76",
+      "object_name": "timer",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "76",
+      "object_name": "timer",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "77",
+      "object_name": "rubiks_cube",
+      "experiment": 2,
+      "condition": "los",
+      "supported_by_released_pipeline": true
+    },
+    {
+      "object_id": "77",
+      "object_name": "rubiks_cube",
+      "experiment": 2,
+      "condition": "nlos",
+      "supported_by_released_pipeline": true
+    }
+  ]
+}

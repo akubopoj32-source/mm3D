@@ -1,0 +1,145 @@
+commit 3884a12608b9860bc203790613c8d779395d6c98
+Author: YourName <your_email@example.com>
+Date:   Wed Nov 25 15:45:00 2026 +0800
+
+    Add verified causal-fix GeRaF 1.0 sugar-box and GeRaF 2.0 thin-shell decoupled ULoS scripts
+
+ tools/geraf1_sugar_box_fixed.py   | 394 ++++++++++++++++++++++++
+ tools/geraf2_inner_shell_proof.py | 624 ++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 1018 insertions(+)
+
+commit 0afc630c45c0930036fa6b220d83e2f2bb835787
+Author: YourName <your_email@example.com>
+Date:   Wed Nov 25 14:56:26 2026 +0800
+
+    chore: snapshot Codex handover state before Antigravity debugging (2026-11-25)
+
+ .gitignore                                         |   1 +
+ .../geraf/bunnyboxv1/geraf2_bunnyboxv1_stage2.py   |   2 +-
+ configs/pipelines/bunnyboxv1.py                    |   4 +-
+ docs/工作站验证.md                                 |  62 ++++
+ docs/雷达网格实验.md                               |  35 +++
+ geraf/hooks/visualization.py                       |   8 +-
+ geraf/models/model_utils/matched_filter.py         |   5 +-
+ geraf/models/rendering/rf_rendering.py             |  55 ++--
+ geraf/ops/RFMatchedFilter/__init__.py              |   1 +
+ .../csrc/matched_filter/MatchedFilter.h            |  24 +-
+ .../csrc/matched_filter/MatchedFilter_cuda.cu      |  60 ++--
+ .../matched_filter/MatchedFilter_cuda_kernel.cu    |  77 +++--
+ geraf/ops/RFMatchedFilter/csrc/vision.cpp          |  30 +-
+ .../RFMatchedFilter/faster_matched_filter_cuda.py  |  23 +-
+ geraf/ops/RFMatchedFilter/matched_filter_cuda.py   |  23 +-
+ .../csrc/signal_tracer/SignalTracer_cuda_kernel.cu |  12 +-
+ pyproject.toml                                     |   2 +-
+ setup.py                                           |   8 +-
+ setup_blackwell.sh                                 |  38 +++
+ tools/collect_reproduction_closeout.py             |  83 ++++++
+ tools/evaluate_geraf_meshes.py                     |  71 +++++
+ tools/evaluate_mmnorm_closeout.py                  |  80 +++++
+ tools/geraf1_closeout.py                           |  94 ++++++
+ tools/geraf1_depth_scan.py                         | 213 ++++++++++++++
+ tools/geraf1_offcenter.py                          | 324 +++++++++++++++++++++
+ tools/geraf1_sugar_box.py                          | 258 ++++++++++++++++
+ tools/geraf_sugar_box_input.py                     | 279 ++++++++++++++++++
+ tools/inner_batch_experiments.py                   | 249 ++++++++++++++++
+ tools/inspect_inner_sdf.py                         |  96 ++++++
+ tools/package_reproduction_closeout.py             | 117 ++++++++
+ tools/plot_inner_echo.py                           | 100 +++++++
+ tools/plot_rf_comparison.py                        | 146 ++++++++++
+ tools/prepare_alignment_server.sh                  |  47 +++
+ tools/prepare_paper_alignment.py                   | 133 +++++++++
+ tools/rf_depth_ablation.py                         | 149 ++++++++++
+ tools/rf_inner_echo_diagnostic.py                  | 170 +++++++++++
+ tools/rf_inner_weight_experiment.py                | 132 +++++++++
+ tools/rf_oracle_geometry.py                        | 292 +++++++++++++++++++
+ tools/run_inner_batch_server.sh                    |  43 +++
+ tools/run_reproduction_closeout.sh                 | 107 +++++++
+ tools/screen_inner_batch.py                        | 103 +++++++
+ tools/smoke_test_geraf.py                          | 278 ++++++++++++++++++
+ tools/synthetic_rf_experiment.py                   | 186 ++++++++++++
+ tools/test.py                                      |   3 +
+ tools/train.py                                     |   1 +
+ tools/validate_mf_frequency.py                     | 173 +++++++++++
+ 46 files changed, 4276 insertions(+), 121 deletions(-)
+
+commit 0f86c62bc07dc8749c1f5e72550f6a421b171b32
+Author: Jiachen Lu <jiachen.lu@epfl.ch>
+Date:   Wed Sep 23 16:05:52 2026 +0200
+
+    update readme
+
+ .dockerignore                                      |   32 +
+ .gitignore                                         |   41 +
+ Dockerfile                                         |   46 +
+ LICENSE                                            |  131 +++
+ README.md                                          |  258 +++++
+ assets/GeRaF-video-front.png                       |  Bin 0 -> 364712 bytes
+ assets/geraf-title.svg                             |   11 +
+ configs/_base_/default_runtime.py                  |   25 +
+ configs/_base_/radar/matched_filter_setup.py       |   31 +
+ configs/_base_/radar/radar_setup.py                |   40 +
+ configs/_base_/schedules/schedule-2x.py            |   32 +
+ .../geraf/bunnyboxv1/geraf2_bunnyboxv1_stage1.py   |  185 +++
+ .../geraf/bunnyboxv1/geraf2_bunnyboxv1_stage2.py   |  194 ++++
+ configs/neus/boxv1/neus_boxv1.py                   |  174 +++
+ configs/pipelines/bunnyboxv1.py                    |   23 +
+ docs/PrepareData.md                                |   66 ++
+ docs/installation.md                               |   91 ++
+ geraf/__init__.py                                  |    3 +
+ geraf/datasets/__init__.py                         |   11 +
+ geraf/datasets/rf_dataset.py                       |  183 +++
+ geraf/datasets/rgb_dataset.py                      |  137 +++
+ geraf/datasets/transforms/__init__.py              |   49 +
+ geraf/datasets/transforms/base_transform.py        |   10 +
+ geraf/datasets/transforms/common.py                |   27 +
+ geraf/datasets/transforms/formatting.py            |  110 ++
+ geraf/datasets/transforms/loading.py               |  238 ++++
+ geraf/datasets/transforms/sample.py                |  137 +++
+ geraf/datasets/transforms/transform.py             |  114 ++
+ geraf/hooks/__init__.py                            |    5 +
+ geraf/hooks/visualization.py                       |  131 +++
+ geraf/models/__init__.py                           |    3 +
+ geraf/models/model_utils/__init__.py               |    3 +
+ geraf/models/model_utils/field.py                  |  270 +++++
+ geraf/models/model_utils/matched_filter.py         |  108 ++
+ geraf/models/model_utils/ray_sampler.py            |   66 ++
+ geraf/models/model_utils/ray_tracer.py             |   58 +
+ geraf/models/networks/__init__.py                  |   14 +
+ geraf/models/networks/nerf_network.py              |  134 +++
+ geraf/models/networks/sdf_network.py               |  504 +++++++++
+ geraf/models/networks/sdf_network_debug.py         |   26 +
+ geraf/models/rendering/__init__.py                 |   10 +
+ geraf/models/rendering/base.py                     |   44 +
+ geraf/models/rendering/neus.py                     |  417 +++++++
+ geraf/models/rendering/rf_rendering.py             | 1197 ++++++++++++++++++++
+ geraf/ops/RFMatchedFilter/__init__.py              |   18 +
+ geraf/ops/RFMatchedFilter/csrc/cuda_version.cu     |   31 +
+ .../csrc/matched_filter/MatchedFilter.h            |  133 +++
+ .../csrc/matched_filter/MatchedFilter_cuda.cu      |  469 ++++++++
+ .../matched_filter/MatchedFilter_cuda_kernel.cu    |  578 ++++++++++
+ geraf/ops/RFMatchedFilter/csrc/vision.cpp          |   99 ++
+ .../RFMatchedFilter/faster_matched_filter_cuda.py  |  319 ++++++
+ geraf/ops/RFMatchedFilter/matched_filter_cuda.py   |  255 +++++
+ geraf/ops/RFSignalTracer/__init__.py               |   18 +
+ .../ops/RFSignalTracer/bilinear_raysample_cuda.py  |  145 +++
+ geraf/ops/RFSignalTracer/csrc/cuda_version.cu      |   30 +
+ .../csrc/signal_tracer/SignalTracer.h              |  127 +++
+ .../csrc/signal_tracer/SignalTracer_cuda.cu        |  526 +++++++++
+ .../csrc/signal_tracer/SignalTracer_cuda_kernel.cu |  876 ++++++++++++++
+ geraf/ops/RFSignalTracer/csrc/vision.cpp           |   99 ++
+ geraf/ops/RFSignalTracer/signal_tracer_cuda.py     |  188 +++
+ geraf/ops/__init__.py                              |    2 +
+ geraf/utils/__init__.py                            |   25 +
+ geraf/utils/config.py                              |   51 +
+ geraf/utils/matched_filter/__init__.py             |    2 +
+ geraf/utils/matched_filter/cuda_tools.py           |   29 +
+ geraf/utils/registry.py                            |   36 +
+ pyproject.toml                                     |   35 +
+ requirements.txt                                   |   14 +
+ setup.py                                           |   65 ++
+ setup_env.sh                                       |   16 +
+ tools/overall_train.py                             |  285 +++++
+ tools/test.py                                      |  175 +++
+ tools/train.py                                     |  484 ++++++++
+ uv.lock                                            |  910 +++++++++++++++
+ 74 files changed, 11429 insertions(+)

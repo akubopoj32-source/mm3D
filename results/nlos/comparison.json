@@ -1,0 +1,13 @@
+{
+  "reproduced_points": 4555,
+  "reference_points": 4899,
+  "reproduced_taus_m": [
+    0.009661517105996609
+  ],
+  "reference_taus_m": [
+    0.007727375254034996
+  ],
+  "mean_run_to_ref_mm": 1.3812904484976452,
+  "mean_ref_to_run_mm": 1.4475995564394042,
+  "fscore_vs_released_cloud_at_15mm": 1.0
+}

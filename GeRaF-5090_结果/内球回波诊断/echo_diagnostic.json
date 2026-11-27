@@ -1,0 +1,230 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "original_run_gpu": "NVIDIA GeForce RTX 5090",
+  "grid_shape": [
+    41,
+    41,
+    41
+  ],
+  "voxel_spacing_mm": [
+    6.999999046325684,
+    6.999999046325684,
+    6.999999046325684
+  ],
+  "shell_center_mm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "shell_radius_mm": 60.0,
+  "interior_radius_mm": 55.0,
+  "inner_radius_mm": 23.0,
+  "centers_mm": {
+    "a": [
+      19.0,
+      -12.0,
+      7.0
+    ],
+    "b": [
+      -22.0,
+      16.0,
+      7.0
+    ]
+  },
+  "true_displacement_mm": [
+    -40.99999999999999,
+    28.0,
+    0.0
+  ],
+  "true_displacement_norm_mm": 49.648766349225625,
+  "original_combined_volume_max_relative_l2": 1.3391714901445084e-06,
+  "relative_l2_by_view": [
+    1.2769096429110505e-06,
+    1.3391714901445084e-06,
+    1.3035451047471724e-06,
+    1.2976071275261347e-06,
+    1.327900349679112e-06,
+    1.2631395520656952e-06,
+    1.3217254490882624e-06,
+    1.2633448704946204e-06
+  ],
+  "view_names": [
+    "0_0_0",
+    "1_45_0",
+    "2_90_0",
+    "3_135_0",
+    "4_180_0",
+    "5_225_0",
+    "6_270_0",
+    "7_315_0"
+  ],
+  "location_metrics": {
+    "a": {
+      "inner_only": {
+        "peak_mm": [
+          21.0,
+          -14.0,
+          7.0
+        ],
+        "peak_to_true_center_mm": 2.8284272301133653,
+        "peak_in_true_sphere": true,
+        "top10_percent_weighted_center_mm": [
+          7.787903308868408,
+          -4.998868465423584,
+          6.869061470031738
+        ],
+        "top10_percent_center_error_mm": 13.21908097630766,
+        "true_region_mean": 0.1797177642583847,
+        "other_region_mean": 0.05564147233963013,
+        "true_to_other_ratio": 3.2299246788024902,
+        "true_to_interior_background_ratio": 3.8046488761901855
+      },
+      "combined_magnitude": {
+        "peak_mm": [
+          21.0,
+          -14.0,
+          7.0
+        ],
+        "peak_to_true_center_mm": 2.8284272301133653,
+        "peak_in_true_sphere": true,
+        "top10_percent_weighted_center_mm": [
+          7.398921489715576,
+          -4.386319637298584,
+          6.939098358154297
+        ],
+        "top10_percent_center_error_mm": 13.876485764965295,
+        "true_region_mean": 0.18288838863372803,
+        "other_region_mean": 0.0625264048576355,
+        "true_to_other_ratio": 2.924978494644165,
+        "true_to_interior_background_ratio": 3.2472591400146484
+      },
+      "paired_abs_change": {
+        "peak_mm": [
+          21.0,
+          -14.0,
+          7.0
+        ],
+        "peak_to_true_center_mm": 2.8284272301133653,
+        "peak_in_true_sphere": true,
+        "top10_percent_weighted_center_mm": [
+          7.296324729919434,
+          -4.769138336181641,
+          6.972485065460205
+        ],
+        "top10_percent_center_error_mm": 13.757257359931927,
+        "true_region_mean": 0.169632226228714,
+        "other_region_mean": 0.04920405149459839,
+        "true_to_other_ratio": 3.4475255012512207,
+        "true_to_interior_background_ratio": 4.237687110900879
+      },
+      "per_view_paired_true_to_other_ratio": [
+        10.892412185668945,
+        3.192349433898926,
+        2.6159212589263916,
+        2.294511556625366,
+        3.5771899223327637,
+        1.6277066469192505,
+        12.56300163269043,
+        8.873886108398438
+      ]
+    },
+    "b": {
+      "inner_only": {
+        "peak_mm": [
+          -21.0,
+          14.0,
+          7.0
+        ],
+        "peak_to_true_center_mm": 2.2360677176037718,
+        "peak_in_true_sphere": true,
+        "top10_percent_weighted_center_mm": [
+          -6.27506685256958,
+          4.861045837402344,
+          7.610928535461426
+        ],
+        "top10_percent_center_error_mm": 19.280121046558286,
+        "true_region_mean": 0.17758367955684662,
+        "other_region_mean": 0.05461060255765915,
+        "true_to_other_ratio": 3.251816987991333,
+        "true_to_interior_background_ratio": 3.6899571418762207
+      },
+      "combined_magnitude": {
+        "peak_mm": [
+          -21.0,
+          14.0,
+          7.0
+        ],
+        "peak_to_true_center_mm": 2.2360677176037718,
+        "peak_in_true_sphere": true,
+        "top10_percent_weighted_center_mm": [
+          -5.060379981994629,
+          3.5809409618377686,
+          7.704471588134766
+        ],
+        "top10_percent_center_error_mm": 21.016185194855915,
+        "true_region_mean": 0.1801081746816635,
+        "other_region_mean": 0.060533929616212845,
+        "true_to_other_ratio": 2.9753260612487793,
+        "true_to_interior_background_ratio": 3.141277313232422
+      },
+      "paired_abs_change": {
+        "peak_mm": [
+          -21.0,
+          14.0,
+          7.0
+        ],
+        "peak_to_true_center_mm": 2.2360677176037718,
+        "peak_in_true_sphere": true,
+        "top10_percent_weighted_center_mm": [
+          -5.692278861999512,
+          4.804185390472412,
+          7.745251178741455
+        ],
+        "top10_percent_center_error_mm": 19.795035355385203,
+        "true_region_mean": 0.16637969017028809,
+        "other_region_mean": 0.047696422785520554,
+        "true_to_other_ratio": 3.4883053302764893,
+        "true_to_interior_background_ratio": 4.057844161987305
+      },
+      "per_view_paired_true_to_other_ratio": [
+        3.1490073204040527,
+        1.5842411518096924,
+        10.218467712402344,
+        10.79619026184082,
+        11.975141525268555,
+        3.751645088195801,
+        2.537652015686035,
+        2.405933380126953
+      ]
+    }
+  },
+  "shift_metrics": {
+    "inner_only": {
+      "displacement_mm": [
+        -14.062970161437988,
+        9.859914302825928,
+        0.7418670654296875
+      ],
+      "displacement_error_mm": 32.48409845396927,
+      "projection_along_true_shift_mm": 17.173828068567556
+    },
+    "combined_magnitude": {
+      "displacement_mm": [
+        -12.459301471710205,
+        7.9672605991363525,
+        0.7653732299804688
+      ],
+      "displacement_error_mm": 34.877900116933766,
+      "projection_along_true_shift_mm": 14.782132791651591
+    },
+    "paired_abs_change": {
+      "displacement_mm": [
+        -12.988603591918945,
+        9.573323726654053,
+        0.77276611328125
+      ],
+      "displacement_error_mm": 33.53770854842623,
+      "projection_along_true_shift_mm": 16.124989007455508
+    }
+  }
+}

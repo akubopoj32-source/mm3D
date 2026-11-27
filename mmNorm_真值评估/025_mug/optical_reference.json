@@ -1,0 +1,40 @@
+{
+  "trial": "025_mug / 90_180_230 / exp2",
+  "source": "mmNorm/sample_data/025_mug/robot_collected/90_180_230/exp2/los/unprocessed/camera/continuous_experiment_1724719030_camera.pkl",
+  "source_sha256": "5f7a3b834449c678d7a8e49b566829b49176f5c12cbb491e877df032e0ad8fb1",
+  "reference_basis": "Measured LOS depth with an independent RGB foreground mask. No author mask was present in the archive for this trial.",
+  "mask_method": "Largest 4-connected red-dominant region. Retain valid depth foreground above the foam support; handle hole is not filled.",
+  "rgb_roi_xyxy_exclusive": [
+    295,
+    209,
+    425,
+    306
+  ],
+  "foam_roi_xyxy_exclusive": [
+    300,
+    180,
+    403,
+    202
+  ],
+  "minimum_red_excess_exclusive": 18,
+  "foam_median_depth_mm": 662.0,
+  "foam_clearance_mm": 12,
+  "rgb_mask_pixels": 7218,
+  "invalid_depth_removed": 57,
+  "near_foam_depth_removed": 205,
+  "reference_points": 6956,
+  "bounds_xyz_mm": [
+    [
+      128.05918940360533,
+      239.91375488995132
+    ],
+    [
+      183.39386807266195,
+      263.9410025672038
+    ],
+    [
+      -415.9261696750182,
+      -342.0338448789595
+    ]
+  ]
+}

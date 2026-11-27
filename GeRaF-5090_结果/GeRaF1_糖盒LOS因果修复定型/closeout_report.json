@@ -1,0 +1,158 @@
+{
+  "state": "complete",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "torch": "2.4.1+cu124",
+  "seed": 42,
+  "source_case": "E:\\DeskTop\\\u6beb\u7c73\u6ce2\u4e09\u7ef4\u91cd\u5efa\u590d\u73b0\\GeRaF-5090_\u7ed3\u679c\\GeRaF1_\u7cd6\u76d2LOS\u77ed\u8bad",
+  "steps": 600,
+  "elapsed_s": 517.3947517999986,
+  "fixes": {
+    "with_grad_regression": 0.1,
+    "deviation_init_val": 0.5,
+    "freeze_inv_s_step": 600,
+    "final_inv_s": 148.39825439453125,
+    "bank_size": 2,
+    "ray_aperture": 10,
+    "signal_network": "FixedPowerNetwork",
+    "sdf_offset_m": 0.0
+  },
+  "fitted_log_power": 5.985001564025879,
+  "history": [
+    {
+      "step": 1,
+      "mf_loss": 4.567519187927246,
+      "grad_loss": 0.004035669844597578,
+      "light_power": 7.553643226623535,
+      "elapsed_s": 1.6
+    },
+    {
+      "step": 100,
+      "mf_loss": 0.11250205338001251,
+      "grad_loss": 0.018269097432494164,
+      "light_power": 7.008706092834473,
+      "elapsed_s": 86.5
+    },
+    {
+      "step": 150,
+      "mf_loss": 0.09063106030225754,
+      "grad_loss": 0.01699088327586651,
+      "light_power": 6.849859237670898,
+      "elapsed_s": 128.4
+    },
+    {
+      "step": 200,
+      "mf_loss": 0.10299354791641235,
+      "grad_loss": 0.02352898381650448,
+      "light_power": 6.610107421875,
+      "elapsed_s": 170.2
+    },
+    {
+      "step": 300,
+      "mf_loss": 0.09294244647026062,
+      "grad_loss": 0.01383269764482975,
+      "light_power": 6.2490739822387695,
+      "elapsed_s": 255.9
+    },
+    {
+      "step": 400,
+      "mf_loss": 0.07987042516469955,
+      "grad_loss": 0.009020240046083927,
+      "light_power": 6.0792694091796875,
+      "elapsed_s": 342.4
+    },
+    {
+      "step": 450,
+      "mf_loss": 0.09381205588579178,
+      "grad_loss": 0.009376704692840576,
+      "light_power": 6.028718948364258,
+      "elapsed_s": 386.8
+    },
+    {
+      "step": 500,
+      "mf_loss": 0.08119525015354156,
+      "grad_loss": 0.009199748747050762,
+      "light_power": 5.997631549835205,
+      "elapsed_s": 430.2
+    },
+    {
+      "step": 600,
+      "mf_loss": 0.07003972679376602,
+      "grad_loss": 0.007688221987336874,
+      "light_power": 5.985001564025879,
+      "elapsed_s": 517.4
+    }
+  ],
+  "mesh": {
+    "grid": [
+      61,
+      61,
+      61
+    ],
+    "bounds_m": [
+      0.06,
+      0.3,
+      0.125,
+      0.365,
+      -0.54,
+      -0.3
+    ],
+    "sdf_range_m": [
+      -0.012919281609356403,
+      0.055093202739953995
+    ],
+    "vertices": 6080,
+    "faces": 12156
+  },
+  "checkpoint_sha256": "442aefe7456a515fc560e7a2d7244e1a5e15117d5fdd10346d3230b5fe400b0c",
+  "optical_visible_points": 686,
+  "old_baseline_same_evaluator": {
+    "inv_s": 12.475162506103516,
+    "sdf0": {
+      "visible_points": 583,
+      "precision_15mm": 0.15437392795883362,
+      "recall_15mm": 0.1326530612244898,
+      "fscore_15mm": 0.14269162753826453,
+      "bidirectional_mean_mm": 20.81099026147801,
+      "reference_to_surface_median_mm": 18.660010108801657,
+      "precision_10mm": 0.0,
+      "recall_10mm": 0.0,
+      "fscore_10mm": 0.0,
+      "shared_xy_cells": 559,
+      "signed_z_error_median_mm": -19.817787751679305,
+      "abs_z_error_median_mm": 19.817787751679305,
+      "mean_z_error_mm": -23.86345025452924
+    }
+  },
+  "fixed_result": {
+    "sdf0": {
+      "visible_points": 586,
+      "precision_15mm": 0.89419795221843,
+      "recall_15mm": 0.9198250728862973,
+      "fscore_15mm": 0.9068304924372282,
+      "bidirectional_mean_mm": 6.980459286404072,
+      "reference_to_surface_median_mm": 5.500181591088747,
+      "precision_10mm": 0.7986348122866894,
+      "recall_10mm": 0.7667638483965015,
+      "fscore_10mm": 0.7823748895570203,
+      "shared_xy_cells": 553,
+      "signed_z_error_median_mm": -4.224835630214752,
+      "abs_z_error_median_mm": 4.5525452399633455,
+      "mean_z_error_mm": -6.5774981816938975
+    },
+    "volumetric_echo_surface": {
+      "visible_points": 714,
+      "precision_15mm": 0.8333333333333334,
+      "recall_15mm": 0.9446064139941691,
+      "fscore_15mm": 0.8854878382071605,
+      "bidirectional_mean_mm": 6.991003247927703,
+      "reference_to_surface_median_mm": 5.039717680902308,
+      "precision_10mm": 0.726890756302521,
+      "recall_10mm": 0.8309037900874635,
+      "fscore_10mm": 0.7754248283779851,
+      "shared_xy_cells": 635,
+      "signed_z_error_median_mm": -4.033609467620824,
+      "abs_z_error_median_mm": 4.51490385757447,
+      "mean_z_error_mm": -8.357576169035264
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "sampling_recreated_from_ablation_inputs": {
+    "all_target_points": 479392,
+    "used_target_points": 294676,
+    "inner_band_before_masks": 1340,
+    "inner_band_after_ray_mask": 1313,
+    "inner_band_after_ray_mask_and_interpolation": 1313,
+    "batches_with_used_inner_band": 200,
+    "inner_band_half_width_mm": 3.5,
+    "batches": 200
+  },
+  "sdf_near_inner_sphere": {
+    "original_stage1": {
+      "sdf_at_inner_center_mm": -16.387406714450076,
+      "sdf_on_true_inner_surface_mm": [
+        -31.136705765542196,
+        -9.037317576692937,
+        17.434406632529754
+      ],
+      "radial_directions": 1024,
+      "near_surface_zero_crossing_directions": 248,
+      "zero_crossing_fraction": 0.2421875,
+      "probe_band_half_width_mm": 7.0
+    },
+    "original_stage2": {
+      "sdf_at_inner_center_mm": -20.541791669137847,
+      "sdf_on_true_inner_surface_mm": [
+        -29.841442609493498,
+        -10.986472713274878,
+        -0.1962717700417016
+      ],
+      "radial_directions": 1024,
+      "near_surface_zero_crossing_directions": 252,
+      "zero_crossing_fraction": 0.24609375,
+      "probe_band_half_width_mm": 7.0
+    },
+    "A_stage1_continue": {
+      "sdf_at_inner_center_mm": -7.495578714041165,
+      "sdf_on_true_inner_surface_mm": [
+        -19.43956293343638,
+        -2.013904344369064,
+        20.283313668318396
+      ],
+      "radial_directions": 1024,
+      "near_surface_zero_crossing_directions": 224,
+      "zero_crossing_fraction": 0.21875,
+      "probe_band_half_width_mm": 7.0
+    },
+    "B_stage2_full": {
+      "sdf_at_inner_center_mm": -22.4216955015379,
+      "sdf_on_true_inner_surface_mm": [
+        -29.305187509416466,
+        -12.612473014278548,
+        -3.017762038326207
+      ],
+      "radial_directions": 1024,
+      "near_surface_zero_crossing_directions": 142,
+      "zero_crossing_fraction": 0.138671875,
+      "probe_band_half_width_mm": 7.0
+    },
+    "C_stage2_no_depth": {
+      "sdf_at_inner_center_mm": -18.900004591468758,
+      "sdf_on_true_inner_surface_mm": [
+        -26.70040811405693,
+        -8.251412244839488,
+        1.3429668355248725
+      ],
+      "radial_directions": 1024,
+      "near_surface_zero_crossing_directions": 334,
+      "zero_crossing_fraction": 0.326171875,
+      "probe_band_half_width_mm": 7.0
+    }
+  }
+}

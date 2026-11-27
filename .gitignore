@@ -1,0 +1,39 @@
+# Local virtualenvs & tools
+_tools/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Large raw datasets (MITO sample_data ~24.6 GB)
+mmNorm/sample_data/
+
+# Large binary data, checkpoints, archives, and dense meshes
+*.npy
+*.npz
+*.pkl
+*.pth
+*.pt
+*.ckpt
+*.tar
+*.tar.gz
+*.gz
+*.zip
+*.7z
+*.bin
+*.so
+*.pyd
+*.dll
+*.exe
+*.ply
+*.obj
+
+# Temporary / Office lock files
+~$*
+.DS_Store
+Thumbs.db
+.playwright-cli/

@@ -1,0 +1,43 @@
+{
+  "device": "cuda",
+  "torch": "2.9.1+cu128",
+  "pipeline": [
+    "neus",
+    "stage1",
+    "stage2"
+  ],
+  "neus": {
+    "loss": [
+      0.4113101363182068,
+      0.3931823968887329,
+      0.3696545362472534
+    ],
+    "grid": [
+      20,
+      20,
+      20
+    ],
+    "vertices": 1064,
+    "faces": 2124
+  },
+  "rf_data": {
+    "frames": 2,
+    "sampled_targets": 208
+  },
+  "cuda_ops": {
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "sar_energy": 24271.4453125,
+    "max_sigma_grad": 24271.42578125
+  },
+  "rf_training": {
+    "stage1": {
+      "mf_loss": 1.9542317390441895,
+      "grad_loss": 0.02984953485429287
+    },
+    "stage2": {
+      "mf_loss": 2.0008440017700195,
+      "grad_loss": 0.02795015648007393,
+      "depth_loss": 0.028528980910778046
+    }
+  }
+}

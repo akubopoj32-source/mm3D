@@ -1,0 +1,61 @@
+{
+  "geraf1": {
+    "paper": "https://arxiv.org/html/2605.29097v1",
+    "steps": 50000,
+    "sdf_layers": 8,
+    "sdf_width": 256,
+    "encoding_levels": 10,
+    "adc_samples": 64,
+    "adc_rate_hz": 1250000.0,
+    "ray_grid_side": 32,
+    "coarse_samples": 32,
+    "target_samples": 64,
+    "antenna_pairs": 65536,
+    "banks": 21,
+    "largest_bank_pairs": 3121,
+    "source_of_weight_decay_and_clipping": "Released GeRaF configuration; unspecified in the 1.0 paper",
+    "cosine_minimum_lr": "0 chosen explicitly; the 1.0 paper states cosine scheduling without its endpoint",
+    "remaining": [
+      "MITO sugar box with one aperture instead of the authors' multi-view data",
+      "Circular ray mask makes the effective count lower than nominal 1024",
+      "Historical mask thresholds and voxel cache are adaptation choices",
+      "Start frequency and other radar calibration follow MITO measurements",
+      "5 mm MF target grid and 4 mm extraction grid",
+      "Zero isosurface used; the author-selected 1.0 surface level is unavailable",
+      "Full-mesh camera reference and author alignment transform are unavailable"
+    ]
+  },
+  "geraf2": {
+    "paper": "https://arxiv.org/html/2605.29098v1",
+    "steps_per_stage": 100000,
+    "sdf_layers": 8,
+    "sdf_width": 256,
+    "encoding_levels": 10,
+    "previous_main_experiment": {
+      "sdf_layers": 4,
+      "sdf_width": 64,
+      "encoding_levels": 0
+    },
+    "loss_choice": "L2 following the inherited MF objective described in the papers",
+    "published_config_difference": "Released configs use multires=6, charbonier, and 50000 steps",
+    "remaining": [
+      "Author multi-view RF, calibrated RGB, and optical reference data are required",
+      "Vision SDF must be retrained at full capacity before RF stages",
+      "Published camera and robot transforms apply to the author data",
+      "10000 mesh points, 15 mm F1, declared rigid alignment, and box crop are required"
+    ]
+  },
+  "mmnorm": {
+    "paper": "https://laura-dodds.github.io/papers/mmNorm.pdf",
+    "aligned": [
+      "Released reconstruction stages",
+      "15 mm F-score",
+      "P80 height compensation"
+    ],
+    "remaining": [
+      "Two objects only",
+      "Spoon camera-to-mesh fit differs from author ICP transform"
+    ]
+  },
+  "launch_status": "Profiles exported; full-budget server experiments have not been launched"
+}

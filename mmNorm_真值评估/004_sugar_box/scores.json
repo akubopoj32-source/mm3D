@@ -1,0 +1,34 @@
+{
+  "trial": "004_sugar_box / 0_0_0 / exp2",
+  "reference": "mmNorm_\u771f\u503c\u8bc4\u4f30/004_sugar_box/sugar_box_optical_reference.ply",
+  "reference_points": 15184,
+  "reference_basis": "Author-provided object mask and measured LOS depth in the MITO Exp 2 radar frame",
+  "object_diameter_mm_from_mito_mesh": 197.77764853237156,
+  "fscore_threshold_mm": 15.0,
+  "scoring": "Separate vertical P80 position error, then remove only that signed vertical shift for shape F-score. Point errors and plots use the original coordinates.",
+  "paper": "https://laura-dodds.github.io/papers/mmNorm.pdf#page=8",
+  "scores": {
+    "los": {
+      "reconstructed_points": 32126,
+      "vertical_position_error_mm": 1.4030320000000263,
+      "vertical_shape_compensation_mm": 1.4030320000000263,
+      "shape_precision_15mm": 1.0,
+      "shape_recall_15mm": 0.9959826132771338,
+      "shape_fscore_15mm": 0.9979872636684595,
+      "median_point_error_mm_without_correction": 1.3880074489560976,
+      "p90_point_error_mm_without_correction": 3.5032745331265565,
+      "points_with_error_under_5_percent_diameter": 0.9999377451285563
+    },
+    "nlos": {
+      "reconstructed_points": 31782,
+      "vertical_position_error_mm": 1.4030320000000263,
+      "vertical_shape_compensation_mm": 1.4030320000000263,
+      "shape_precision_15mm": 1.0,
+      "shape_recall_15mm": 0.9959167544783983,
+      "shape_fscore_15mm": 0.9979542004883523,
+      "median_point_error_mm_without_correction": 1.5617286456060453,
+      "p90_point_error_mm_without_correction": 3.7711892666799565,
+      "points_with_error_under_5_percent_diameter": 0.9996538921402052
+    }
+  }
+}

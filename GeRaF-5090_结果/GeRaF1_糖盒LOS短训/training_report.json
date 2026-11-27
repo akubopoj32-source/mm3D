@@ -1,0 +1,233 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "steps": 240,
+  "seed": 42,
+  "data": "MITO real sugar-box LOS",
+  "training_apertures": 1,
+  "preparation": {
+    "chirps": 8192,
+    "antenna_pairs": 32768,
+    "sampling": {
+      "method": "one random chirp per acquisition-order stratum"
+    },
+    "adc_polyphase_decimation": 8,
+    "max_roi_beat_hz": 337751.2240920393,
+    "adc_nyquist_hz": 625000.0,
+    "fc_start_ghz": 77.5001,
+    "selected_mf_peak_mm": [
+      145.00000000000003,
+      255.0,
+      -380.0
+    ],
+    "original_mf_peak_mm": [
+      175.0,
+      305.0,
+      -400.0
+    ],
+    "decimation_amplitude_correlation_on_probe": 0.9970638734938094,
+    "full_to_sampled_aperture_amplitude_correlation": 0.6829856958962462,
+    "mf_seconds": 15.630850900022779,
+    "radar_cfg": {
+      "numADCSample": 64,
+      "adcSampleRate": 1250000.0,
+      "sub_adc": 1,
+      "fc_start": 775.001,
+      "As_sci": 586116.0,
+      "trans_power": 114.74193572998047
+    },
+    "mf_shape": [
+      49,
+      49,
+      49
+    ],
+    "selected_mf_peak_to_optical_mm": 13.626755372347453
+  },
+  "ray_aperture": 6,
+  "antenna_banks": 8,
+  "normalization": "Measured MF divided by its 99th percentile before forming training loss.",
+  "comparison": "Frontmost z for each 5 mm XY grid cell. No post-hoc registration.",
+  "training": {
+    "views": 1,
+    "seconds": 133.65510989999166,
+    "samples": [
+      {
+        "step": 1,
+        "loss": 0.612846314907074,
+        "retained_fraction": 1.0
+      },
+      {
+        "step": 100,
+        "loss": 0.06618661433458328,
+        "retained_fraction": 0.9928850679068388
+      },
+      {
+        "step": 200,
+        "loss": 0.054814547300338745,
+        "retained_fraction": 0.988522211474068
+      },
+      {
+        "step": 240,
+        "loss": 0.05565285682678223,
+        "retained_fraction": 0.9866938105706412
+      }
+    ],
+    "surface": {
+      "grid": [
+        36,
+        36,
+        36
+      ],
+      "iso_level_m": 0.0,
+      "sdf_range_m": [
+        -0.02012229710817337,
+        0.09153976291418076
+      ],
+      "vertices": 4835,
+      "faces": 9306,
+      "checkpoint_reload": true
+    },
+    "fitted_log_power": 7.5429158210754395
+  },
+  "geraf_mesh": {
+    "grid": [
+      61,
+      61,
+      61
+    ],
+    "bounds_m": [
+      0.06,
+      0.3,
+      0.125,
+      0.365,
+      -0.54,
+      -0.3
+    ],
+    "vertices": 5882,
+    "faces": 11760
+  },
+  "mf_baseline": {
+    "frames": 1,
+    "threshold": 41.555572509765625,
+    "threshold_method": "Otsu on summed MF",
+    "input_points": 18676,
+    "poisson_depth": 6,
+    "vertices": 39166,
+    "faces": 78575
+  },
+  "optical_visible_points": 686,
+  "metrics": {
+    "Matched filter + Poisson": {
+      "visible_points": 2080,
+      "precision_15mm": 0.046634615384615385,
+      "recall_15mm": 0.5685131195335277,
+      "fscore_15mm": 0.08619845011404262,
+      "bidirectional_mean_mm": 33.1827943412009,
+      "reference_to_surface_median_mm": 14.063963871130982
+    },
+    "GeRaF 1.0 adaptation": {
+      "visible_points": 550,
+      "precision_15mm": 0.30363636363636365,
+      "recall_15mm": 0.3673469387755102,
+      "fscore_15mm": 0.33246695791627495,
+      "bidirectional_mean_mm": 19.53933490042469,
+      "reference_to_surface_median_mm": 17.57174699875865
+    }
+  },
+  "full_aperture_baseline_diagnostic": {
+    "method": "Full-aperture FFT matching followed by the same Otsu and Poisson pipeline",
+    "chirps": 56385,
+    "metadata": {
+      "frames": 1,
+      "threshold": 1162.150390625,
+      "threshold_method": "Otsu on summed MF",
+      "input_points": 9941,
+      "poisson_depth": 6,
+      "vertices": 26796,
+      "faces": 53754
+    },
+    "metrics": {
+      "visible_points": 600,
+      "precision_15mm": 0.31666666666666665,
+      "recall_15mm": 0.8163265306122449,
+      "fscore_15mm": 0.45631942359651756,
+      "bidirectional_mean_mm": 16.02250866032894,
+      "reference_to_surface_median_mm": 10.968069084086302
+    }
+  },
+  "verification": {
+    "checked_saved_supervision_voxels": 27,
+    "independently_recomputed_metrics": true
+  },
+  "initialization_diagnostic": {
+    "surface": {
+      "grid": [
+        61,
+        61,
+        61
+      ],
+      "bounds_m": [
+        0.06,
+        0.3,
+        0.125,
+        0.365,
+        -0.54,
+        -0.3
+      ],
+      "vertices": 3958,
+      "faces": 7912
+    },
+    "metrics": {
+      "visible_points": 396,
+      "precision_15mm": 0.4090909090909091,
+      "recall_15mm": 0.4402332361516035,
+      "fscore_15mm": 0.4240911218598845,
+      "bidirectional_mean_mm": 18.06499208370007,
+      "reference_to_surface_median_mm": 16.636225749249398
+    },
+    "fixed_sample_mf_l2_before": 1.5786241292953491,
+    "fixed_sample_mf_l2_after": 2.235988140106201,
+    "fixed_ray_seed": 12345,
+    "uses_same_training_aperture": true,
+    "mask_enabled": false,
+    "cosine_anneal_used_for_both": 1.0,
+    "repeat_fixed_ray_batches": [
+      {
+        "seed": 12345,
+        "before": 1.5786241292953491,
+        "after": 2.235988140106201
+      },
+      {
+        "seed": 12346,
+        "before": 1.963652491569519,
+        "after": 3.1039416790008545
+      },
+      {
+        "seed": 12347,
+        "before": 2.6561052799224854,
+        "after": 3.0974624156951904
+      },
+      {
+        "seed": 12348,
+        "before": 2.244819402694702,
+        "after": 1.639353632926941
+      },
+      {
+        "seed": 12349,
+        "before": 0.6173583269119263,
+        "after": 2.3658230304718018
+      },
+      {
+        "seed": 12350,
+        "before": 1.8642933368682861,
+        "after": 2.2245912551879883
+      }
+    ],
+    "mean_mf_l2_before": 1.8208088278770447,
+    "mean_mf_l2_after": 2.4445266922314963
+  },
+  "shared_xy_geometry_diagnostic": {
+    "common_cells": 542,
+    "reference_xy_coverage": 0.7900874635568513,
+    "signed_z_error_median_mm": -21.97556371520995
+  }
+}

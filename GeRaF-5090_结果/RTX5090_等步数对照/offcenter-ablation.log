@@ -1,0 +1,175 @@
+Starting A_stage1_continue
+/opt/miniforge3/envs/torch-common/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+A_stage1_continue 1/200: total loss 0.463415
+A_stage1_continue 50/200: total loss 0.321961
+A_stage1_continue 100/200: total loss 0.391222
+A_stage1_continue 150/200: total loss 0.390368
+A_stage1_continue 200/200: total loss 0.300234
+/opt/miniforge3/envs/torch-common/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 154.59it/s]
+Starting B_stage2_full
+2026/11/16 15:35:14 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/offcenter_sphere/vision_smoke.pth...
+B_stage2_full 1/200: total loss 0.425011
+B_stage2_full 50/200: total loss 0.274638
+B_stage2_full 100/200: total loss 0.379295
+B_stage2_full 150/200: total loss 0.342050
+B_stage2_full 200/200: total loss 0.297785
+2026/11/16 15:35:20 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/offcenter_sphere/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 156.33it/s]
+Starting C_stage2_no_depth
+2026/11/16 15:35:21 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/offcenter_sphere/vision_smoke.pth...
+C_stage2_no_depth 1/200: total loss 0.408383
+C_stage2_no_depth 50/200: total loss 0.260236
+C_stage2_no_depth 100/200: total loss 0.363783
+C_stage2_no_depth 150/200: total loss 0.329010
+C_stage2_no_depth 200/200: total loss 0.290023
+2026/11/16 15:35:27 - Loading target SDF weights from /data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/offcenter_sphere/vision_smoke.pth...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 275.00it/s]
+{
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "torch": "2.9.1+cu128",
+  "source_run": "/data/PersonalData/LiuChang/GeRaF-5090-rf-experiments/work_dirs/offcenter_sphere",
+  "scene": "off-center sphere, no occluder",
+  "seed": 42,
+  "stage1_checkpoint_steps": 200,
+  "updates_per_branch": 200,
+  "total_updates_per_branch": 400,
+  "optimizer": "new Adam at 1e-4 for each branch",
+  "shared_ray_batches": 200,
+  "existing_stage1_geometry": {
+    "predicted_to_gt_mean_mm": 30.910424085892046,
+    "gt_to_predicted_mean_mm": 17.849501494809125,
+    "bidirectional_mean_mm": 24.379962790350586,
+    "bbox_center_mm": [
+      -7.470572367310524,
+      4.613285884261131,
+      7.631409913301468
+    ],
+    "bbox_center_error_mm": 49.97145481697096,
+    "fscore_5mm": 0.13363547324055214
+  },
+  "branches": {
+    "A_stage1_continue": {
+      "model_schedule_first_step": 201,
+      "initial_parameters_sha256": "a5afcbfe8435068a3decd9587cafe7e56c6a062aa7914e437a43ddfe9df7d05b",
+      "last_batch_losses": {
+        "mf_loss": 0.29553258419036865,
+        "grad_loss": 0.004701676312834024
+      },
+      "surface": {
+        "grid": [
+          41,
+          41,
+          41
+        ],
+        "iso_level_m": 0.0,
+        "sdf_range_m": [
+          -0.02417217381298542,
+          0.12886030972003937
+        ],
+        "vertices": 2784,
+        "faces": 5564,
+        "checkpoint_reload": true
+      },
+      "geometry": {
+        "predicted_to_gt_mean_mm": 27.806726142364017,
+        "gt_to_predicted_mean_mm": 18.130884503627684,
+        "bidirectional_mean_mm": 22.968805322995852,
+        "bbox_center_mm": [
+          -6.338151171803474,
+          1.4180578291416168,
+          5.090356804430485
+        ],
+        "bbox_center_error_mm": 47.67546059865189,
+        "fscore_5mm": 0.17148690728945507
+      }
+    },
+    "B_stage2_full": {
+      "model_schedule_first_step": 1,
+      "initial_parameters_sha256": "efc843da6f039e54926425f734aab3649093ff096910ece0a79d6b632aae144e",
+      "last_batch_losses": {
+        "mf_loss": 0.28479456901550293,
+        "grad_loss": 0.001579528907313943,
+        "depth_loss": 0.01141116302460432
+      },
+      "surface": {
+        "grid": [
+          41,
+          41,
+          41
+        ],
+        "iso_level_m": 0.0,
+        "sdf_range_m": [
+          -0.030615700408816338,
+          0.12027928978204727
+        ],
+        "vertices": 3210,
+        "faces": 6416,
+        "checkpoint_reload": true
+      },
+      "geometry": {
+        "predicted_to_gt_mean_mm": 23.772284144686708,
+        "gt_to_predicted_mean_mm": 11.347838838752878,
+        "bidirectional_mean_mm": 17.560061491719793,
+        "bbox_center_mm": [
+          -1.3748779892921448,
+          -7.008939981460571,
+          10.554315522313118
+        ],
+        "bbox_center_error_mm": 38.49936491491909,
+        "fscore_5mm": 0.19533749715672152
+      }
+    },
+    "C_stage2_no_depth": {
+      "model_schedule_first_step": 1,
+      "initial_parameters_sha256": "efc843da6f039e54926425f734aab3649093ff096910ece0a79d6b632aae144e",
+      "last_batch_losses": {
+        "mf_loss": 0.2884061634540558,
+        "grad_loss": 0.0016168922884389758
+      },
+      "surface": {
+        "grid": [
+          41,
+          41,
+          41
+        ],
+        "iso_level_m": 0.0,
+        "sdf_range_m": [
+          -0.03163504600524902,
+          0.11939819157123566
+        ],
+        "vertices": 3436,
+        "faces": 6868,
+        "checkpoint_reload": true
+      },
+      "geometry": {
+        "predicted_to_gt_mean_mm": 26.754748408895086,
+        "gt_to_predicted_mean_mm": 11.744514781734765,
+        "bidirectional_mean_mm": 19.249631595314927,
+        "bbox_center_mm": [
+          -4.952475428581238,
+          -5.141131579875946,
+          11.777130886912346
+        ],
+        "bbox_center_error_mm": 42.438054342046996,
+        "fscore_5mm": 0.17098133787814232
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "B_stage2_full minus A_stage1_continue",
+      "bidirectional_mean_delta_mm": -5.408743831276059,
+      "bbox_center_error_delta_mm": -9.176095683732797,
+      "fscore_5mm_delta": 0.02385058986726646
+    },
+    {
+      "comparison": "B_stage2_full minus C_stage2_no_depth",
+      "bidirectional_mean_delta_mm": -1.689570103595134,
+      "bbox_center_error_delta_mm": -3.9386894271279047,
+      "fscore_5mm_delta": 0.024356159278579204
+    }
+  ]
+}

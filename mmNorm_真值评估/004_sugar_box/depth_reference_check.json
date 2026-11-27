@@ -1,0 +1,82 @@
+{
+  "trial": "004_sugar_box / 0_0_0 / exp2",
+  "input_camera": "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/los/unprocessed/camera/continuous_experiment_1725070177_camera.pkl",
+  "author_mask": "mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/los/processed/camera/camera_masks.pkl",
+  "coordinate_frame": "MITO Experiment 2 radar frame, metres",
+  "pose_matches_author_mask": true,
+  "mask_pixels": 15202,
+  "valid_measured_depth_points": 15184,
+  "valid_depth_fraction_in_mask": 0.9988159452703592,
+  "missing_pixels_in_mask": 18,
+  "largest_missing_component_pixels": 8,
+  "valid_depth_min_max_mm": [
+    615.0,
+    649.0
+  ],
+  "interior_plane_abs_residual_median_p95_mm": [
+    0.9121136932837004,
+    2.8544118883585314
+  ],
+  "radar_frame_bounds_mm": [
+    [
+      135.15702392675817,
+      228.61345528487016
+    ],
+    [
+      155.00208293694547,
+      333.585026921477
+    ],
+    [
+      -420.7408926595687,
+      -385.98425655149913
+    ]
+  ],
+  "radar_grid_check": {
+    "los": {
+      "radar_grid_bounds_mm": [
+        [
+          -100.0,
+          447.50000000000057
+        ],
+        [
+          -50.0,
+          550.0000000000005
+        ],
+        [
+          -550.0,
+          -299.99999999999983
+        ]
+      ],
+      "reference_points_inside_grid": 15184,
+      "radar_amplitude_peak_mm": [
+        175.00000000000023,
+        305.00000000000034,
+        -399.9999999999999
+      ]
+    },
+    "nlos": {
+      "radar_grid_bounds_mm": [
+        [
+          -100.0,
+          447.50000000000057
+        ],
+        [
+          -50.0,
+          550.0000000000005
+        ],
+        [
+          -550.0,
+          -299.99999999999983
+        ]
+      ],
+      "reference_points_inside_grid": 15184,
+      "radar_amplitude_peak_mm": [
+        180.00000000000026,
+        180.00000000000023,
+        -399.9999999999999
+      ]
+    }
+  },
+  "reference_construction": "Author mask and valid measured depth pixels. No depth inpainting or plane fitting to exported points.",
+  "calibration_source": "https://github.com/signalkinetics/MITO_Codebase/blob/main/src/segmentation/evaluate_segmentation.py"
+}

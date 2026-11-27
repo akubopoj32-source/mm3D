@@ -1,0 +1,287 @@
+{
+  "trial": "004_sugar_box / 0_0_0 / exp2 / nlos",
+  "method": "Threshold the magnitude of the pre-normal-estimation SAR image (sum_img)",
+  "scope": "Single-trial pilot. The paper's cross-object backprojection threshold and exact baseline settings were not verified.",
+  "voxel_selection": "abs(image) >= threshold * max(abs(image)); voxel center, without additional crop",
+  "figure": "The fixed 0.50 amplitude threshold was specified before scoring. Original radar coordinates are plotted.",
+  "sources": {
+    "sar_volume": {
+      "file": "results/baselines/sugar_box_sar.npz",
+      "sha256": "cde876f797e1cd98cbfff86483b2e693c5986095c18d606219ed21940b816cd7"
+    },
+    "mmnorm": {
+      "file": "results/sugar_box/nlos/reproduced.ply",
+      "sha256": "e0d9168d816906188a6d3d1b6f8a976eab98466531326671e7b447c4a5adf9e8"
+    },
+    "optical_truth": {
+      "file": "mmNorm_\u771f\u503c\u8bc4\u4f30/004_sugar_box/sugar_box_optical_reference.ply",
+      "sha256": "867082767946d89333f94282a51e42bf414fb97909ba1f44e28268776305e7bb"
+    }
+  },
+  "volume_shape_x_y_z": [
+    550,
+    601,
+    250
+  ],
+  "voxel_spacing_xyz_mm": [
+    1.0000000000000009,
+    1.0000000000000009,
+    1.0000000000000009
+  ],
+  "truth_points": 15184,
+  "object_diameter_mm": 197.77764853237156,
+  "fscore_threshold_mm": 15.0,
+  "mmnorm": {
+    "reconstructed_points": 31782,
+    "vertical_position_error_mm": 1.4030320000000263,
+    "vertical_shape_compensation_mm": 1.4030320000000263,
+    "shape_precision_15mm": 1.0,
+    "shape_recall_15mm": 0.9959167544783983,
+    "shape_fscore_15mm": 0.9979542004883523,
+    "median_point_error_mm_without_correction": 1.5617286456060453,
+    "p90_point_error_mm_without_correction": 3.7711892666799565,
+    "points_with_error_under_5_percent_diameter": 0.9996538921402052
+  },
+  "fixed_threshold_result": {
+    "relative_amplitude_threshold": 0.5,
+    "reconstructed_points": 244871,
+    "vertical_position_error_mm": 0.40303199999991435,
+    "vertical_shape_compensation_mm": 0.40303199999991435,
+    "shape_precision_15mm": 0.6965177583298962,
+    "shape_recall_15mm": 1.0,
+    "shape_fscore_15mm": 0.8211146095111547,
+    "median_point_error_mm_without_correction": 9.749120299011224,
+    "p90_point_error_mm_without_correction": 28.13208569797283,
+    "points_with_error_under_5_percent_diameter": 0.5058091811606927
+  },
+  "threshold_sensitivity": [
+    {
+      "relative_amplitude_threshold": 0.05,
+      "reconstructed_points": 14172081,
+      "vertical_position_error_mm": 81.59696800000016,
+      "vertical_shape_compensation_mm": -81.59696800000016,
+      "shape_precision_15mm": 0.0284142462917055,
+      "shape_recall_15mm": 1.0,
+      "shape_fscore_15mm": 0.055258367713521384,
+      "median_point_error_mm_without_correction": 89.14903129294795,
+      "p90_point_error_mm_without_correction": 181.14086615284847,
+      "points_with_error_under_5_percent_diameter": 0.03297836076437892
+    },
+    {
+      "relative_amplitude_threshold": 0.1,
+      "reconstructed_points": 3080118,
+      "vertical_position_error_mm": 18.596968000000103,
+      "vertical_shape_compensation_mm": -18.596968000000103,
+      "shape_precision_15mm": 0.20025304225357599,
+      "shape_recall_15mm": 1.0,
+      "shape_fscore_15mm": 0.3336847068141299,
+      "median_point_error_mm_without_correction": 38.63255117669566,
+      "p90_point_error_mm_without_correction": 85.34990078408063,
+      "points_with_error_under_5_percent_diameter": 0.1344604330093847
+    },
+    {
+      "relative_amplitude_threshold": 0.15,
+      "reconstructed_points": 1983519,
+      "vertical_position_error_mm": 5.596968000000091,
+      "vertical_shape_compensation_mm": -5.596968000000091,
+      "shape_precision_15mm": 0.28563931074015425,
+      "shape_recall_15mm": 1.0,
+      "shape_fscore_15mm": 0.4443537286919285,
+      "median_point_error_mm_without_correction": 28.24047896755635,
+      "p90_point_error_mm_without_correction": 77.91316717060532,
+      "points_with_error_under_5_percent_diameter": 0.19080381886939324
+    },
+    {
+      "relative_amplitude_threshold": 0.2,
+      "reconstructed_points": 1575470,
+      "vertical_position_error_mm": 4.59696800000009,
+      "vertical_shape_compensation_mm": -4.59696800000009,
+      "shape_precision_15mm": 0.33070829657181666,
+      "shape_recall_15mm": 1.0,
+      "shape_fscore_15mm": 0.49704100804630214,
+      "median_point_error_mm_without_correction": 23.99053124734281,
+      "p90_point_error_mm_without_correction": 77.41621000761322,
+      "points_with_error_under_5_percent_diameter": 0.22534227881203706
+    },
+    {
+      "relative_amplitude_threshold": 0.25,
+      "reconstructed_points": 1254174,
+      "vertical_position_error_mm": 3.596968000000089,
+      "vertical_shape_compensation_mm": -3.596968000000089,
+      "shape_precision_15mm": 0.38173172143578166,
+      "shape_recall_15mm": 1.0,
+      "shape_fscore_15mm": 0.5525410114187977,
+      "median_point_error_mm_without_correction": 20.199057208808384,
+      "p90_point_error_mm_without_correction": 75.7922204197493,
+      "points_with_error_under_5_percent_diameter": 0.2654918695492013
+    },
+    {
+      "relative_amplitude_threshold": 0.3,
+      "reconstructed_points": 974861,
+      "vertical_position_error_mm": 2.5969680000000883,
+      "vertical_shape_compensation_mm": -2.5969680000000883,
+      "shape_precision_15mm": 0.44263336003799514,
+      "shape_recall_15mm": 1.0,
+      "shape_fscore_15mm": 0.6136463668445007,
+      "median_point_error_mm_without_correction": 16.8823702499443,
+      "p90_point_error_mm_without_correction": 72.90268061797782,
+      "points_with_error_under_5_percent_diameter": 0.3139298833372142
+    },
+    {
+      "relative_amplitude_threshold": 0.35,
+      "reconstructed_points": 733853,
+      "vertical_position_error_mm": 2.5969680000000883,
+      "vertical_shape_compensation_mm": -2.5969680000000883,
+      "shape_precision_15mm": 0.5033255979058476,
+      "shape_recall_15mm": 1.0,
+      "shape_fscore_15mm": 0.6696162143543445,
+      "median_point_error_mm_without_correction": 14.093217681743386,
+      "p90_point_error_mm_without_correction": 68.85211924264348,
+      "points_with_error_under_5_percent_diameter": 0.367985141438408
+    },
+    {
+      "relative_amplitude_threshold": 0.4,
+      "reconstructed_points": 530852,
+      "vertical_position_error_mm": 1.5969680000000874,
+      "vertical_shape_compensation_mm": -1.5969680000000874,
+      "shape_precision_15mm": 0.5721161453663168,
+      "shape_recall_15mm": 1.0,
+      "shape_fscore_15mm": 0.7278293617842195,
+      "median_point_error_mm_without_correction": 12.049343283565063,
+      "p90_point_error_mm_without_correction": 63.25454778078132,
+      "points_with_error_under_5_percent_diameter": 0.421795528697264
+    },
+    {
+      "relative_amplitude_threshold": 0.45,
+      "reconstructed_points": 368439,
+      "vertical_position_error_mm": 0.5969680000000865,
+      "vertical_shape_compensation_mm": -0.5969680000000865,
+      "shape_precision_15mm": 0.6381544841886988,
+      "shape_recall_15mm": 1.0,
+      "shape_fscore_15mm": 0.779113924050633,
+      "median_point_error_mm_without_correction": 10.690856503578313,
+      "p90_point_error_mm_without_correction": 48.57970633118707,
+      "points_with_error_under_5_percent_diameter": 0.46906272137314453
+    },
+    {
+      "relative_amplitude_threshold": 0.5,
+      "reconstructed_points": 244871,
+      "vertical_position_error_mm": 0.40303199999991435,
+      "vertical_shape_compensation_mm": 0.40303199999991435,
+      "shape_precision_15mm": 0.6965177583298962,
+      "shape_recall_15mm": 1.0,
+      "shape_fscore_15mm": 0.8211146095111547,
+      "median_point_error_mm_without_correction": 9.749120299011224,
+      "p90_point_error_mm_without_correction": 28.13208569797283,
+      "points_with_error_under_5_percent_diameter": 0.5058091811606927
+    },
+    {
+      "relative_amplitude_threshold": 0.55,
+      "reconstructed_points": 152598,
+      "vertical_position_error_mm": 1.4030319999999152,
+      "vertical_shape_compensation_mm": 1.4030319999999152,
+      "shape_precision_15mm": 0.7516939933681962,
+      "shape_recall_15mm": 1.0,
+      "shape_fscore_15mm": 0.858248068685584,
+      "median_point_error_mm_without_correction": 9.043313345852688,
+      "p90_point_error_mm_without_correction": 24.47491902977791,
+      "points_with_error_under_5_percent_diameter": 0.534993905555774
+    },
+    {
+      "relative_amplitude_threshold": 0.6,
+      "reconstructed_points": 86319,
+      "vertical_position_error_mm": 2.403031999999916,
+      "vertical_shape_compensation_mm": 2.403031999999916,
+      "shape_precision_15mm": 0.8076900798202018,
+      "shape_recall_15mm": 0.9996707060063225,
+      "shape_fscore_15mm": 0.8934841550840894,
+      "median_point_error_mm_without_correction": 8.567596410254263,
+      "p90_point_error_mm_without_correction": 21.081554050082577,
+      "points_with_error_under_5_percent_diameter": 0.5572469560583417
+    },
+    {
+      "relative_amplitude_threshold": 0.65,
+      "reconstructed_points": 42324,
+      "vertical_position_error_mm": 2.403031999999916,
+      "vertical_shape_compensation_mm": 2.403031999999916,
+      "shape_precision_15mm": 0.8366411492297514,
+      "shape_recall_15mm": 0.9741833508956796,
+      "shape_fscore_15mm": 0.9001887021049204,
+      "median_point_error_mm_without_correction": 8.305501325157973,
+      "p90_point_error_mm_without_correction": 19.807174062804737,
+      "points_with_error_under_5_percent_diameter": 0.5723466591059446
+    },
+    {
+      "relative_amplitude_threshold": 0.7,
+      "reconstructed_points": 17261,
+      "vertical_position_error_mm": 3.403031999999917,
+      "vertical_shape_compensation_mm": 3.403031999999917,
+      "shape_precision_15mm": 0.8890562539829674,
+      "shape_recall_15mm": 0.8767123287671232,
+      "shape_fscore_15mm": 0.8828411451521418,
+      "median_point_error_mm_without_correction": 8.172900256463453,
+      "p90_point_error_mm_without_correction": 18.654450110603438,
+      "points_with_error_under_5_percent_diameter": 0.5842071722379931
+    },
+    {
+      "relative_amplitude_threshold": 0.75,
+      "reconstructed_points": 5692,
+      "vertical_position_error_mm": 3.403031999999917,
+      "vertical_shape_compensation_mm": 3.403031999999917,
+      "shape_precision_15mm": 0.9179550245959242,
+      "shape_recall_15mm": 0.6869072708113804,
+      "shape_fscore_15mm": 0.7857994825814634,
+      "median_point_error_mm_without_correction": 7.891050693061643,
+      "p90_point_error_mm_without_correction": 16.43491110792253,
+      "points_with_error_under_5_percent_diameter": 0.6106816584680252
+    },
+    {
+      "relative_amplitude_threshold": 0.8,
+      "reconstructed_points": 1604,
+      "vertical_position_error_mm": 3.403031999999917,
+      "vertical_shape_compensation_mm": 3.403031999999917,
+      "shape_precision_15mm": 0.9407730673316709,
+      "shape_recall_15mm": 0.4580479452054795,
+      "shape_fscore_15mm": 0.6161176684275517,
+      "median_point_error_mm_without_correction": 7.402116072887783,
+      "p90_point_error_mm_without_correction": 15.37684846155514,
+      "points_with_error_under_5_percent_diameter": 0.6440149625935162
+    },
+    {
+      "relative_amplitude_threshold": 0.85,
+      "reconstructed_points": 471,
+      "vertical_position_error_mm": 6.40303199999992,
+      "vertical_shape_compensation_mm": 6.40303199999992,
+      "shape_precision_15mm": 1.0,
+      "shape_recall_15mm": 0.26231559536354054,
+      "shape_fscore_15mm": 0.41561016330150774,
+      "median_point_error_mm_without_correction": 7.300683490913636,
+      "p90_point_error_mm_without_correction": 14.550541357341121,
+      "points_with_error_under_5_percent_diameter": 0.6390658174097664
+    },
+    {
+      "relative_amplitude_threshold": 0.9,
+      "reconstructed_points": 107,
+      "vertical_position_error_mm": 6.40303199999992,
+      "vertical_shape_compensation_mm": 6.40303199999992,
+      "shape_precision_15mm": 1.0,
+      "shape_recall_15mm": 0.08476027397260275,
+      "shape_fscore_15mm": 0.15627466456195738,
+      "median_point_error_mm_without_correction": 7.3266800394311575,
+      "p90_point_error_mm_without_correction": 13.03528485125008,
+      "points_with_error_under_5_percent_diameter": 0.6074766355140186
+    },
+    {
+      "relative_amplitude_threshold": 0.95,
+      "reconstructed_points": 16,
+      "vertical_position_error_mm": 9.403031999999921,
+      "vertical_shape_compensation_mm": 9.403031999999921,
+      "shape_precision_15mm": 1.0,
+      "shape_recall_15mm": 0.052950474183350894,
+      "shape_fscore_15mm": 0.10057543157368026,
+      "median_point_error_mm_without_correction": 12.421563486443091,
+      "p90_point_error_mm_without_correction": 12.666579462144469,
+      "points_with_error_under_5_percent_diameter": 0.25
+    }
+  ]
+}

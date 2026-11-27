@@ -1,0 +1,101 @@
+{
+  "object_name": "004_sugar_box_los",
+  "frame_count": 1,
+  "sample_cfg": {
+    "bound": [
+      0.06,
+      0.3,
+      0.125,
+      0.365,
+      -0.54,
+      -0.3
+    ],
+    "radius": 0.12,
+    "mf_res": [
+      0.005,
+      0.005,
+      0.005
+    ]
+  },
+  "radar_cfg": {
+    "numADCSample": 512,
+    "adcSampleRate": 10000000,
+    "sub_adc": 1,
+    "fc_start": 775.001,
+    "As_sci": 586116.0,
+    "trans_power": 1.0
+  },
+  "coordinate_frame": "MITO Experiment 2 radar frame",
+  "raw_files": 115,
+  "chirps": 56385,
+  "adc_rows": 225540,
+  "optical_points": 15184,
+  "grid": [
+    49,
+    49,
+    49
+  ],
+  "rx_offsets_mm": [
+    [
+      -10.802427291870117,
+      0.0,
+      0.0
+    ],
+    [
+      -8.868284225463867,
+      0.0,
+      0.0
+    ],
+    [
+      -6.934142112731934,
+      0.0,
+      0.0
+    ],
+    [
+      -5.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "max_virtual_phase_center_offset_mm": 5.401213645935059,
+  "path_offset_m": 0.15,
+  "wavelength_mm": 3.8682847893099495,
+  "original_pose_count": 56385,
+  "max_difference_to_original_pose_mm": 3.282178222541233e-05,
+  "normalization": "sum of complex returns divided by number of selected TX poses",
+  "mf_method": "MITO 4096-point range FFT, floor-bin lookup and coherent carrier backprojection",
+  "metrics": {
+    "mf_peak_mm": [
+      175.0,
+      305.0,
+      -400.0
+    ],
+    "published_mf_resampled_peak_mm": [
+      175.0,
+      305.0,
+      -400.0
+    ],
+    "peak_position_difference_mm": 0.0,
+    "mf_peak_to_optical_mm": 8.674378065002712,
+    "published_peak_to_optical_mm": 8.674378065002712,
+    "amplitude_pearson": 0.9842998262984048,
+    "common_grid_cells_for_phase_check": 60025,
+    "complex_correlation_after_global_phase_alignment": 0.9999999999829792,
+    "relative_complex_residual_after_global_gain": 5.834431745265813e-06,
+    "optical_median_amplitude_fraction_of_peak": 0.49284863986595223,
+    "optical_fraction_above_volume_quantiles": {
+      "p50": 1.0,
+      "p90": 0.9753688092729189,
+      "p95": 0.824222866174921
+    }
+  },
+  "verification": {
+    "geraf_dataset_frames": 1,
+    "matched_filter_samples_finite": 3520,
+    "matched_filter_samples_max": 4021.142822265625,
+    "raw_chirps_compared_sample_by_sample": 230,
+    "plane_geometry_scan_count": 1,
+    "native_geraf_mf_carrier_scaled": 773.704,
+    "training": "not run; native matched filter hardcodes a different FMCW carrier"
+  }
+}

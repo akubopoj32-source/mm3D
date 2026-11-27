@@ -1,0 +1,726 @@
+{
+  "source": "https://www.dropbox.com/scl/fo/4el7e0upppmj1qf9uas6f/ANxN8RKYjgMa1s6csNAzrMg/mmNorm_023_028.zip?rlkey=uoy01k88qo7ml9i3o4khfn4m1&dl=1",
+  "selected_bytes": 3812855250,
+  "members": [
+    {
+      "kind": "experiment_info",
+      "file": "025_mug/robot_collected/90_180_230/exp2/experiment_info.json",
+      "size": 387,
+      "crc32": "df5a2c5f"
+    },
+    {
+      "kind": "los_rgbd",
+      "file": "025_mug/robot_collected/90_180_230/exp2/los/unprocessed/camera/continuous_experiment_1724719030_camera.pkl",
+      "size": 6315938,
+      "crc32": "c74dbef7"
+    },
+    {
+      "kind": "nlos_antenna",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/antenna_locs_1724721457.npz",
+      "size": 5446576,
+      "crc32": "42a934ed"
+    },
+    {
+      "kind": "nlos_robot",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/continuous_experiment_1724721457_0_final_77.pkl",
+      "size": 5069,
+      "crc32": "ddcef9e7"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472156276_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "b7e4bb78"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472157971_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "93e49858"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472159666_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "818c4b3a"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472161356_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "2c224cb5"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472163046_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "f1932848"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472164737_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "81625eaa"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472166421_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "1180e17b"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472168106_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "77b2579a"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472169792_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "f366bb12"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472171471_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "dfbf5bb6"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472173150_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "5fdc0017"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472174830_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "95da75ed"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472176504_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "5c86b7ab"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472178179_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "e79e5a24"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472179854_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "0fee973a"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472181528_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "998c43fa"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472183198_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "b0066d3e"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472184868_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "4baf91c3"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472186538_Raw_0.bin",
+      "size": 32767280,
+      "crc32": "2c5ea4bc"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472188203_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "c43de8b7"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472189869_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "d6abc8e9"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472191534_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "adcfa868"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472193194_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "7ad027b9"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472194853_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "6a6a786e"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472196512_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "e72f361e"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472198173_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "ae1882a5"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472199827_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "e8d8c150"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472201482_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "9f44eec4"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472203136_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "67d49fc6"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472204790_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "c751b9a4"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472206440_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "3ad89c33"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472208089_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "99e1ae94"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472209739_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "d5b2d05a"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472211389_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "898cf78c"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472213034_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "2be0b9c0"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472214679_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "466fe56e"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472216324_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "4fc15c89"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472217968_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "60eba609"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472219613_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "c3c727fb"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472221252_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "1b8f5803"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472222892_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "d6bd510a"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472224533_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "24c53f7a"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472226171_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "1a784ce3"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472227813_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "841201cd"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472229447_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "f7d6e30a"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472231081_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "725ef979"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472232715_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "a821a4b6"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472234349_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "99d048ef"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472235983_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "17b088e9"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472237614_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "88c140ef"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472239245_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "edfd973d"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472240874_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "b725277a"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472242504_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "09e90e6a"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472244133_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "fe8976f1"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472245762_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "c9190840"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472247387_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "462dd4a4"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472249012_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "20d1ee76"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472250636_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "b9f9ba1b"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472252261_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "1079f728"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472253885_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "4e01be25"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472255510_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "2bbe4388"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472257135_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "b0eeaa3e"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472258755_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "ec0fc813"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472260375_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "b977080e"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472261994_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "9eb2fdb0"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472263614_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "978a433a"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472265234_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "723c6bed"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472266854_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "404b22f1"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472268470_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "29eb473b"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472270085_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "981ffa16"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472271700_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "9c099b1f"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472273315_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "ac147285"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472274931_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "047b0529"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472276546_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "554e76e0"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472278161_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "93872142"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472279777_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "6ff2d22e"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472281392_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "3cb41dbb"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472283007_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "decab909"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472284621_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "ff48baf9"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472286230_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "cf5f5b36"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472287840_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "29f1aa58"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472289449_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "26c2bb43"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472291063_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "ce619744"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472292674_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "e2c95f89"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472294284_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "58597dbc"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472295896_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "4ccbb1af"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472297510_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "3562f908"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472299125_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "99e09a78"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472300736_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "76ca35fe"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472302345_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "68c35599"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472303954_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "b650ff48"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472305571_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "a628ccc8"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472307184_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "dd6e2982"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472308800_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "4127fe6d"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472310415_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "ce61efca"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472312030_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "703081d3"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472313645_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "45d3b2de"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472315261_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "e4751681"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472316874_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "04d0a1c7"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472318490_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "1f7d66b0"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472320110_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "fb498cbe"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472321730_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "95039b07"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472323354_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "a3475a4b"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472324979_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "43057e4a"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472326603_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "ab543192"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472328228_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "7c494d9b"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472329857_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "9bcf0349"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472331487_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "5fc836b3"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472333116_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "c4e48e25"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472334745_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "aced4864"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472336375_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "2d77822b"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472338009_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "c56deeeb"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472339644_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "ebe080a3"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472341283_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "36eff08f"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472342923_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "f66a40c7"
+    },
+    {
+      "kind": "nlos_adc",
+      "file": "025_mug/robot_collected/90_180_230/exp2/nlos/unprocessed/radars/77_ghz/radar_data/adc_data_172472344568_Raw_0.bin",
+      "size": 32768000,
+      "crc32": "52a13ff3"
+    }
+  ]
+}

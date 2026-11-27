@@ -1,0 +1,91 @@
+{
+  "device": "cuda",
+  "torch": "2.4.1+cu124",
+  "pipeline": [
+    "neus",
+    "stage1",
+    "stage2"
+  ],
+  "neus": {
+    "loss": [
+      0.411310076713562,
+      0.3931824564933777,
+      0.3696545362472534
+    ],
+    "steps": 3,
+    "grid": [
+      20,
+      20,
+      20
+    ],
+    "vertices": 1064,
+    "faces": 2124
+  },
+  "rf_data": {
+    "frames": 2,
+    "sampled_targets": 208
+  },
+  "cuda_ops": {
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "sar_energy": 24271.4453125,
+    "max_sigma_grad": 24271.42578125
+  },
+  "rf_training": {
+    "stage1": {
+      "mf_loss": 1.9547696113586426,
+      "grad_loss": 0.029849443584680557
+    },
+    "stage2": {
+      "mf_loss": 2.0008440017700195,
+      "grad_loss": 0.027953920885920525,
+      "depth_loss": 0.028481705114245415
+    }
+  },
+  "rf_surfaces": {
+    "initial": {
+      "grid": [
+        20,
+        20,
+        20
+      ],
+      "iso_level_m": 0.0,
+      "sdf_range_m": [
+        -0.3405536413192749,
+        1.3234210014343262
+      ],
+      "vertices": 901,
+      "faces": 1796,
+      "checkpoint_reload": true
+    },
+    "stage1": {
+      "grid": [
+        20,
+        20,
+        20
+      ],
+      "iso_level_m": 0.0,
+      "sdf_range_m": [
+        -0.3415621519088745,
+        1.2999205589294434
+      ],
+      "vertices": 910,
+      "faces": 1812,
+      "checkpoint_reload": true
+    },
+    "stage2": {
+      "grid": [
+        20,
+        20,
+        20
+      ],
+      "iso_level_m": 0.0,
+      "sdf_range_m": [
+        -0.34476494789123535,
+        1.274514079093933
+      ],
+      "vertices": 947,
+      "faces": 1880,
+      "checkpoint_reload": true
+    }
+  }
+}

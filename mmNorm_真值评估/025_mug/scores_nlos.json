@@ -1,0 +1,22 @@
+{
+  "trial": "025_mug / 90_180_230 / exp2 / nlos",
+  "reference": "mmNorm_\u771f\u503c\u8bc4\u4f30/025_mug/mug_optical_reference.ply",
+  "reference_points": 6956,
+  "reference_metadata": "mmNorm_\u771f\u503c\u8bc4\u4f30/025_mug/optical_reference.json",
+  "reconstruction": "results/mug/nlos/reproduced.ply",
+  "reconstruction_sha256": "4b1a7eb83772766d8a02abb672aa168a698af798de6bb32cd2e9be79d6d258a8",
+  "object_diameter_mm": 125.0,
+  "diameter_source": "mmNorm/objects.csv",
+  "fscore_threshold_mm": 15.0,
+  "scores": {
+    "reconstructed_points": 10172,
+    "vertical_position_error_mm": 0.4317960000000398,
+    "vertical_shape_compensation_mm": -0.4317960000000398,
+    "shape_precision_15mm": 0.9622493118364137,
+    "shape_recall_15mm": 0.9384703852788959,
+    "shape_fscore_15mm": 0.9502111055975314,
+    "median_point_error_mm_without_correction": 1.354565642506824,
+    "p90_point_error_mm_without_correction": 5.128881238333798,
+    "points_with_error_under_5_percent_diameter": 0.9174203696421549
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "seed": 44,
+  "configuration": "truth_band_w50_d0",
+  "result": {
+    "initial_parameters_sha256": "4d6dc1b5596010dcdc2977d8e5b090d316d0264cb0340d5d0a5f248ff47a016f",
+    "milestones": {
+      "200": {
+        "surface": {
+          "grid": [
+            41,
+            41,
+            41
+          ],
+          "iso_level_m": 0.0,
+          "sdf_range_m": [
+            -0.02863422967493534,
+            0.1386423408985138
+          ],
+          "vertices": 2256,
+          "faces": 4508,
+          "checkpoint_reload": true
+        },
+        "geometry": {
+          "components": 1,
+          "outer": {
+            "predicted_to_gt_mean_mm": 16.0897712807008,
+            "gt_to_predicted_mean_mm": 17.01344880313482,
+            "bidirectional_mean_mm": 16.55161004191781,
+            "bbox_center_mm": [
+              0.10971352458000183,
+              0.736825168132782,
+              3.939388319849968
+            ],
+            "bbox_center_error_mm": 4.009205497407188,
+            "fscore_5mm": 0.03738796370163543
+          },
+          "inner": null
+        },
+        "matches_inner_reference": false,
+        "probe": {
+          "sdf_at_inner_center_mm": -21.395169748600264,
+          "sdf_on_true_inner_surface_mm": [
+            -28.54739412887595,
+            -9.699979253368776,
+            -0.17763963563721127
+          ],
+          "radial_directions": 1024,
+          "near_surface_zero_crossing_directions": 239,
+          "zero_crossing_fraction": 0.2333984375,
+          "probe_band_half_width_mm": 7.0
+        },
+        "last_batch_loss": 0.3321782052516937
+      },
+      "600": {
+        "surface": {
+          "grid": [
+            41,
+            41,
+            41
+          ],
+          "iso_level_m": 0.0,
+          "sdf_range_m": [
+            -0.02005567029118538,
+            0.13963061571121216
+          ],
+          "vertices": 1344,
+          "faces": 2684,
+          "checkpoint_reload": true
+        },
+        "geometry": {
+          "components": 1,
+          "outer": {
+            "predicted_to_gt_mean_mm": 24.44891929106764,
+            "gt_to_predicted_mean_mm": 27.278032837441913,
+            "bidirectional_mean_mm": 25.863476064254776,
+            "bbox_center_mm": [
+              9.384861215949059,
+              -8.112329989671707,
+              4.042378626763821
+            ],
+            "bbox_center_error_mm": 13.047081775863473,
+            "fscore_5mm": 0.004463855421686747
+          },
+          "inner": null
+        },
+        "matches_inner_reference": false,
+        "probe": {
+          "sdf_at_inner_center_mm": -17.62236680523466,
+          "sdf_on_true_inner_surface_mm": [
+            -17.35093166937494,
+            -6.249187844915238,
+            -0.1781685763239156
+          ],
+          "radial_directions": 1024,
+          "near_surface_zero_crossing_directions": 433,
+          "zero_crossing_fraction": 0.4228515625,
+          "probe_band_half_width_mm": 7.0
+        },
+        "last_batch_loss": 0.291922003030777
+      },
+      "1200": {
+        "surface": {
+          "grid": [
+            41,
+            41,
+            41
+          ],
+          "iso_level_m": 0.0,
+          "sdf_range_m": [
+            -0.01935291662812233,
+            0.1364392191171646
+          ],
+          "vertices": 1290,
+          "faces": 2576,
+          "checkpoint_reload": true
+        },
+        "geometry": {
+          "components": 1,
+          "outer": {
+            "predicted_to_gt_mean_mm": 21.811936531389733,
+            "gt_to_predicted_mean_mm": 29.37268924189383,
+            "bidirectional_mean_mm": 25.592312886641782,
+            "bbox_center_mm": [
+              18.125331960618496,
+              -11.770113371312618,
+              6.345074623823166
+            ],
+            "bbox_center_error_mm": 22.523836250471525,
+            "fscore_5mm": 0.037706591263650543
+          },
+          "inner": null
+        },
+        "matches_inner_reference": false,
+        "probe": {
+          "sdf_at_inner_center_mm": -18.559685692433547,
+          "sdf_on_true_inner_surface_mm": [
+            -12.252698337597055,
+            -8.237098249826484,
+            -4.578900429478119
+          ],
+          "radial_directions": 1024,
+          "near_surface_zero_crossing_directions": 69,
+          "zero_crossing_fraction": 0.0673828125,
+          "probe_band_half_width_mm": 7.0
+        },
+        "last_batch_loss": 0.40858402848243713
+      }
+    },
+    "loss_weight_coverage": {
+      "valid_inner_band_points": 7789,
+      "valid_target_points": 1766280,
+      "unweighted_point_fraction": 0.00440983309554544,
+      "weighted_mass_fraction": 0.18131317387209425
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "trial": "031_spoon / 180_180_180 / exp2",
+  "reference": "YCB Google 16k mesh fitted to paired LOS RGB silhouette, handle depth and support plane",
+  "reference_sources": {
+    "mesh": "https://ycb-benchmarks.s3.amazonaws.com/data/google/031_spoon_google_16k.tgz",
+    "transform": "https://github.com/signalkinetics/MITO_Codebase/blob/main/src/segmentation/evaluate_segmentation.py",
+    "metrics": "https://laura-dodds.github.io/papers/mmNorm.pdf#page=8"
+  },
+  "known_difference_from_paper": "Independent approximate fit. The authors' ICP transform was not present in the local sample.",
+  "reference_diameter_mm": 195.84962263781816,
+  "reference_points": 4108,
+  "silhouette_iou": 0.8635346756152126,
+  "median_absolute_handle_depth_residual_mm": 3.59210997656656,
+  "selected_orientation": "mesh_z_down",
+  "orientation_selection_note": "Enforced concave-up (mesh_z_down) verified against the LOS RGB image and canonical STL geometry (mesh_z_up is inverted with bowl convex-up).",
+  "camera_only_orientation_fit": {
+    "mesh_z_up": {
+      "silhouette_iou": 0.8695872372752596,
+      "median_handle_depth_residual_mm": 2.2655717297135336,
+      "loss": 0.19312186489368266
+    },
+    "mesh_z_down": {
+      "silhouette_iou": 0.8635346756152126,
+      "median_handle_depth_residual_mm": 3.59210997656656,
+      "loss": 0.21808175340595676
+    }
+  },
+  "mesh_fit_offset_xy_m_yaw_rad_height_m": [
+    0.012264226953892269,
+    -0.030432586994548566,
+    0.03728380200828955,
+    -0.0026105741124364573
+  ],
+  "scores": {
+    "los": {
+      "reconstructed_points": 4972,
+      "vertical_position_error_mm": 7.504095222976515,
+      "vertical_shape_compensation_mm": 7.504095222976515,
+      "shape_precision_15mm": 0.9340305711987128,
+      "shape_recall_15mm": 0.9944011684518014,
+      "shape_fscore_15mm": 0.9632709027471495,
+      "median_point_error_mm_without_correction": 4.184254813172595,
+      "p90_point_error_mm_without_correction": 9.372616880857846,
+      "points_with_error_under_5_percent_diameter": 0.9273934030571199
+    },
+    "nlos": {
+      "reconstructed_points": 4555,
+      "vertical_position_error_mm": 7.504095222976515,
+      "vertical_shape_compensation_mm": 7.504095222976515,
+      "shape_precision_15mm": 0.9433589462129528,
+      "shape_recall_15mm": 0.9700584225900681,
+      "shape_fscore_15mm": 0.956522404593865,
+      "median_point_error_mm_without_correction": 3.5795576394200377,
+      "p90_point_error_mm_without_correction": 9.806504745405816,
+      "points_with_error_under_5_percent_diameter": 0.8996706915477497
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "trial": "004_sugar_box / 0_0_0 / exp2 / nlos",
+  "scope": "Public NLOS trial, local reimplementation of the interferometric baseline",
+  "fscore_threshold_mm": 15.0,
+  "reference": {
+    "file": "mmNorm_\u771f\u503c\u8bc4\u4f30/004_sugar_box/sugar_box_optical_reference.ply",
+    "sha256": "867082767946d89333f94282a51e42bf414fb97909ba1f44e28268776305e7bb"
+  },
+  "mmnorm": {
+    "reconstructed_points": 31782,
+    "vertical_position_error_mm": 1.4030320000000263,
+    "vertical_shape_compensation_mm": 1.4030320000000263,
+    "shape_precision_15mm": 1.0,
+    "shape_recall_15mm": 0.9959167544783983,
+    "shape_fscore_15mm": 0.9979542004883523,
+    "median_point_error_mm_without_correction": 1.5617286456060453,
+    "p90_point_error_mm_without_correction": 3.7711892666799565,
+    "points_with_error_under_5_percent_diameter": 0.9996538921402052
+  },
+  "backprojection": {
+    "relative_amplitude_threshold": 0.5,
+    "reconstructed_points": 244871,
+    "vertical_position_error_mm": 0.40303199999991435,
+    "vertical_shape_compensation_mm": 0.40303199999991435,
+    "shape_precision_15mm": 0.6965177583298962,
+    "shape_recall_15mm": 1.0,
+    "shape_fscore_15mm": 0.8211146095111547,
+    "median_point_error_mm_without_correction": 9.749120299011224,
+    "p90_point_error_mm_without_correction": 28.13208569797283,
+    "points_with_error_under_5_percent_diameter": 0.5058091811606927
+  },
+  "interferometric": {
+    "reconstructed_points": 3053,
+    "vertical_position_error_mm": 0.7746830997009124,
+    "vertical_shape_compensation_mm": 0.7746830997009124,
+    "shape_precision_15mm": 0.7454962332132329,
+    "shape_recall_15mm": 0.9996048472075869,
+    "shape_fscore_15mm": 0.8540498388955724,
+    "median_point_error_mm_without_correction": 8.167545166798696,
+    "p90_point_error_mm_without_correction": 30.69776452066651,
+    "points_with_error_under_5_percent_diameter": 0.5653455617425484
+  },
+  "interferometric_settings": {
+    "case": "sugar_box",
+    "trial_path": "004_sugar_box/robot_collected/0_0_0/exp2/nlos",
+    "source": "/data/PersonalData/LiuChang/mmnorm-spoon/mmNorm/sample_data/004_sugar_box/robot_collected/0_0_0/exp2/nlos/processed/radars/77_ghz/normals/normal_data.npz",
+    "method": "Frequency interferometry using mmNorm bistatic subband backprojection",
+    "num_bands": 8,
+    "samples_per_band": 64,
+    "first_sample_hz": 77500100000.0,
+    "adjacent_band_center_spacing_hz": 375114240,
+    "fft_size": 4096,
+    "ti_path_offset_m": 0.15,
+    "xy_step_m": [
+      0.0020000000000000018,
+      0.0020000000000000018
+    ],
+    "relative_anchor_amplitude": 0.5,
+    "relative_pixel_rms_amplitude": 0.5,
+    "depth_anchor_m": -0.40735659592193435,
+    "phase_coherence_median": 0.9008721919562575,
+    "phase_coherence_p10": 0.7896128275755376,
+    "point_count": 3053
+  },
+  "interferometric_result_sha256": "b8043c468016289a0eca739bc8dc1543d1ff01f7227ccff19224efd0e9501e05"
+}

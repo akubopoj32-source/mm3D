@@ -1,0 +1,738 @@
+Fitting reflection parameters for shell_only
+E:\DeskTop\���ײ���ά�ؽ�����\_tools\geraf-local-cuda\packages\torch\nn\utils\weight_norm.py:134: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+2026/11/17 08:54:54 - Loading target SDF weights from E:\DeskTop\���ײ���ά�ؽ�����\GeRaF-5090_���\RTX5090_����վ����\work_dirs\occluding_shell\vision_smoke.pth...
+
+0_0_0:   0%|          | 0/2 [00:00<?, ?it/s]
+0_0_0:  50%|����������     | 1/2 [00:00<00:00,  4.15it/s]
+0_0_0: 100%|��������������������| 2/2 [00:00<00:00,  8.07it/s]
+
+2_90_0:   0%|          | 0/2 [00:00<?, ?it/s]
+2_90_0: 100%|��������������������| 2/2 [00:00<00:00, 142.81it/s]
+
+3_135_0:   0%|          | 0/2 [00:00<?, ?it/s]
+3_135_0: 100%|��������������������| 2/2 [00:00<00:00, 199.66it/s]
+
+4_180_0:   0%|          | 0/2 [00:00<?, ?it/s]
+4_180_0: 100%|��������������������| 2/2 [00:00<00:00, 182.12it/s]
+
+5_225_0:   0%|          | 0/2 [00:00<?, ?it/s]
+5_225_0: 100%|��������������������| 2/2 [00:00<00:00, 200.00it/s]
+
+7_315_0:   0%|          | 0/2 [00:00<?, ?it/s]
+7_315_0: 100%|��������������������| 2/2 [00:00<00:00, 181.61it/s]
+
+1_45_0:   0%|          | 0/2 [00:00<?, ?it/s]
+1_45_0: 100%|��������������������| 2/2 [00:00<00:00, 142.87it/s]
+
+6_270_0:   0%|          | 0/2 [00:00<?, ?it/s]
+6_270_0: 100%|��������������������| 2/2 [00:00<00:00, 200.05it/s]
+{
+  "inner_neighborhood": {
+    "rmse": 2.266467571258545,
+    "nrmse": 0.9999998807907104,
+    "mae": 1.0280205011367798,
+    "observed_mean": 1.0280206203460693,
+    "predicted_mean": 1.304711787497581e-07,
+    "voxels_per_view": 334
+  },
+  "inner_surface_band": {
+    "rmse": 1.9466729164123535,
+    "nrmse": 1.0,
+    "mae": 0.8128514289855957,
+    "observed_mean": 0.8128515481948853,
+    "predicted_mean": 1.1407450273281938e-07,
+    "voxels_per_view": 285
+  },
+  "outer_surface_band": {
+    "rmse": 1.1610372066497803,
+    "nrmse": 1.0,
+    "mae": 0.4968763291835785,
+    "observed_mean": 0.49687644839286804,
+    "predicted_mean": 7.391113143739858e-08,
+    "voxels_per_view": 1904
+  },
+  "full_field": {
+    "rmse": 0.9737494587898254,
+    "nrmse": 0.9999998807907104,
+    "mae": 0.40509384870529175,
+    "observed_mean": 0.4050939083099365,
+    "predicted_mean": 6.207881853015351e-08,
+    "voxels_per_view": 68921
+  }
+}
+Fitting reflection parameters for shell_and_true_inner
+E:\DeskTop\���ײ���ά�ؽ�����\_tools\geraf-local-cuda\packages\torch\nn\utils\weight_norm.py:134: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+2026/11/17 08:55:23 - Loading target SDF weights from E:\DeskTop\���ײ���ά�ؽ�����\GeRaF-5090_���\RTX5090_����վ����\work_dirs\occluding_shell\vision_smoke.pth...
+
+0_0_0:   0%|          | 0/2 [00:00<?, ?it/s]
+0_0_0: 100%|��������������������| 2/2 [00:00<00:00, 105.24it/s]
+
+2_90_0:   0%|          | 0/2 [00:00<?, ?it/s]
+2_90_0: 100%|��������������������| 2/2 [00:00<00:00, 181.94it/s]
+
+3_135_0:   0%|          | 0/2 [00:00<?, ?it/s]
+3_135_0: 100%|��������������������| 2/2 [00:00<00:00, 200.21it/s]
+
+4_180_0:   0%|          | 0/2 [00:00<?, ?it/s]
+4_180_0: 100%|��������������������| 2/2 [00:00<00:00, 174.72it/s]
+
+5_225_0:   0%|          | 0/2 [00:00<?, ?it/s]
+5_225_0: 100%|��������������������| 2/2 [00:00<00:00, 143.29it/s]
+
+7_315_0:   0%|          | 0/2 [00:00<?, ?it/s]
+7_315_0: 100%|��������������������| 2/2 [00:00<00:00, 200.05it/s]
+
+1_45_0:   0%|          | 0/2 [00:00<?, ?it/s]
+1_45_0: 100%|��������������������| 2/2 [00:00<00:00, 153.69it/s]
+
+6_270_0:   0%|          | 0/2 [00:00<?, ?it/s]
+6_270_0: 100%|��������������������| 2/2 [00:00<00:00, 210.40it/s]
+{
+  "inner_neighborhood": {
+    "rmse": 2.266467571258545,
+    "nrmse": 0.9999998807907104,
+    "mae": 1.0280203819274902,
+    "observed_mean": 1.0280206203460693,
+    "predicted_mean": 2.6728304192147334e-07,
+    "voxels_per_view": 334
+  },
+  "inner_surface_band": {
+    "rmse": 1.9466726779937744,
+    "nrmse": 0.9999998807907104,
+    "mae": 0.8128512501716614,
+    "observed_mean": 0.8128515481948853,
+    "predicted_mean": 2.7288578507977945e-07,
+    "voxels_per_view": 285
+  },
+  "outer_surface_band": {
+    "rmse": 1.1610370874404907,
+    "nrmse": 0.9999998807907104,
+    "mae": 0.49687618017196655,
+    "observed_mean": 0.49687644839286804,
+    "predicted_mean": 2.447550286888145e-07,
+    "voxels_per_view": 1904
+  },
+  "full_field": {
+    "rmse": 0.9737493395805359,
+    "nrmse": 0.9999997615814209,
+    "mae": 0.4050936996936798,
+    "observed_mean": 0.4050939083099365,
+    "predicted_mean": 2.1785835713217239e-07,
+    "voxels_per_view": 68921
+  }
+}
+{
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "fit_steps_per_arm": 1200,
+  "seed": 42,
+  "echo_transmission": "unit",
+  "coarse_ray_profile_description": "SDF-derived transmittance before any echo-amplitude override",
+  "fixed_geometry": "analytic SDF; positive outside outer shell and inside the nested inner sphere",
+  "trainable": "GeRaF reflection MLP and light power",
+  "fixed": "SDF, shared spatial features and deviation network",
+  "ray_sampling": {
+    "N_aperture": 10,
+    "N_samples": 24,
+    "N_samples_tgt": 32
+  },
+  "holdout_views": [
+    "1_45_0",
+    "6_270_0"
+  ],
+  "fit_views": [
+    "0_0_0",
+    "2_90_0",
+    "3_135_0",
+    "4_180_0",
+    "5_225_0",
+    "7_315_0"
+  ],
+  "branches": {
+    "shell_only": {
+      "reflection_initial_sha256": "8bbaef00594e383cc0e51cbd746489d959f03a396c02fded250941f6cfe506e7",
+      "first_30_mean_sampled_mf_loss": 0.4912407696247101,
+      "last_30_mean_sampled_mf_loss": 0.4767475773890813,
+      "final_sampled_mf_loss_per_view": [
+        0.46777108311653137,
+        0.4558958411216736,
+        0.528210461139679,
+        0.4388948380947113,
+        0.44349563121795654,
+        0.5088467001914978,
+        0.47325584292411804,
+        0.47326675057411194
+      ],
+      "fit_view_metrics": {
+        "inner_neighborhood": {
+          "rmse": 2.2231321334838867,
+          "nrmse": 1.0,
+          "mae": 1.027217984199524,
+          "observed_mean": 1.027218222618103,
+          "predicted_mean": 1.3967947154469584e-07,
+          "voxels_per_view": 334
+        },
+        "inner_surface_band": {
+          "rmse": 1.8292236328125,
+          "nrmse": 0.9999999403953552,
+          "mae": 0.7860778570175171,
+          "observed_mean": 0.7860779762268066,
+          "predicted_mean": 1.2099678770027822e-07,
+          "voxels_per_view": 285
+        },
+        "outer_surface_band": {
+          "rmse": 1.2430588006973267,
+          "nrmse": 0.9999998807907104,
+          "mae": 0.5194085240364075,
+          "observed_mean": 0.5194085836410522,
+          "predicted_mean": 7.200229390491586e-08,
+          "voxels_per_view": 1904
+        },
+        "full_field": {
+          "rmse": 0.9586647152900696,
+          "nrmse": 0.9999999403953552,
+          "mae": 0.40222057700157166,
+          "observed_mean": 0.40222063660621643,
+          "predicted_mean": 6.698214605194153e-08,
+          "voxels_per_view": 68921
+        }
+      },
+      "holdout_metrics": {
+        "inner_neighborhood": {
+          "rmse": 2.266467571258545,
+          "nrmse": 0.9999998807907104,
+          "mae": 1.0280205011367798,
+          "observed_mean": 1.0280206203460693,
+          "predicted_mean": 1.304711787497581e-07,
+          "voxels_per_view": 334
+        },
+        "inner_surface_band": {
+          "rmse": 1.9466729164123535,
+          "nrmse": 1.0,
+          "mae": 0.8128514289855957,
+          "observed_mean": 0.8128515481948853,
+          "predicted_mean": 1.1407450273281938e-07,
+          "voxels_per_view": 285
+        },
+        "outer_surface_band": {
+          "rmse": 1.1610372066497803,
+          "nrmse": 1.0,
+          "mae": 0.4968763291835785,
+          "observed_mean": 0.49687644839286804,
+          "predicted_mean": 7.391113143739858e-08,
+          "voxels_per_view": 1904
+        },
+        "full_field": {
+          "rmse": 0.9737494587898254,
+          "nrmse": 0.9999998807907104,
+          "mae": 0.40509384870529175,
+          "observed_mean": 0.4050939083099365,
+          "predicted_mean": 6.207881853015351e-08,
+          "voxels_per_view": 68921
+        }
+      },
+      "global_gain_fit_on_six_views": 1922736.006013163,
+      "holdout_metrics_after_global_gain": {
+        "inner_neighborhood": {
+          "rmse": 2.0349936485290527,
+          "nrmse": 0.8978700637817383,
+          "mae": 0.8816829919815063,
+          "observed_mean": 1.0280206203460693,
+          "predicted_mean": 0.25086161494255066,
+          "voxels_per_view": 334
+        },
+        "inner_surface_band": {
+          "rmse": 1.756009578704834,
+          "nrmse": 0.9020568132400513,
+          "mae": 0.6994687914848328,
+          "observed_mean": 0.8128515481948853,
+          "predicted_mean": 0.2193351536989212,
+          "voxels_per_view": 285
+        },
+        "outer_surface_band": {
+          "rmse": 1.017400860786438,
+          "nrmse": 0.8762862086296082,
+          "mae": 0.42302703857421875,
+          "observed_mean": 0.49687644839286804,
+          "predicted_mean": 0.1421116143465042,
+          "voxels_per_view": 1904
+        },
+        "full_field": {
+          "rmse": 0.8496406674385071,
+          "nrmse": 0.8725453615188599,
+          "mae": 0.33159130811691284,
+          "observed_mean": 0.4050939083099365,
+          "predicted_mean": 0.11936115473508835,
+          "voxels_per_view": 68921
+        }
+      },
+      "per_holdout_view": {
+        "1_45_0": {
+          "inner_neighborhood": {
+            "rmse": 2.3350605964660645,
+            "nrmse": 0.9999998807907104,
+            "mae": 1.0506188869476318,
+            "observed_mean": 1.0506190061569214,
+            "predicted_mean": 1.2945926641805272e-07,
+            "voxels_per_view": 334
+          },
+          "inner_surface_band": {
+            "rmse": 2.0172932147979736,
+            "nrmse": 1.0,
+            "mae": 0.817654550075531,
+            "observed_mean": 0.8176546096801758,
+            "predicted_mean": 1.26793750609977e-07,
+            "voxels_per_view": 285
+          },
+          "outer_surface_band": {
+            "rmse": 1.0683872699737549,
+            "nrmse": 0.9999998807907104,
+            "mae": 0.48284846544265747,
+            "observed_mean": 0.482848584651947,
+            "predicted_mean": 8.797356088052766e-08,
+            "voxels_per_view": 1904
+          },
+          "full_field": {
+            "rmse": 0.9389631152153015,
+            "nrmse": 0.9999999403953552,
+            "mae": 0.3866260349750519,
+            "observed_mean": 0.38662609457969666,
+            "predicted_mean": 7.545727953583992e-08,
+            "voxels_per_view": 68921
+          }
+        },
+        "6_270_0": {
+          "inner_neighborhood": {
+            "rmse": 2.195732593536377,
+            "nrmse": 0.9999998807907104,
+            "mae": 1.0054219961166382,
+            "observed_mean": 1.0054221153259277,
+            "predicted_mean": 1.3148306265975407e-07,
+            "voxels_per_view": 334
+          },
+          "inner_surface_band": {
+            "rmse": 1.8733922243118286,
+            "nrmse": 0.9999999403953552,
+            "mae": 0.8080483675003052,
+            "observed_mean": 0.80804842710495,
+            "predicted_mean": 1.0135524775023441e-07,
+            "voxels_per_view": 285
+          },
+          "outer_surface_band": {
+            "rmse": 1.2468211650848389,
+            "nrmse": 0.9999998211860657,
+            "mae": 0.5109042525291443,
+            "observed_mean": 0.5109042525291443,
+            "predicted_mean": 5.984871620512422e-08,
+            "voxels_per_view": 1904
+          },
+          "full_field": {
+            "rmse": 1.0073351860046387,
+            "nrmse": 0.9999998807907104,
+            "mae": 0.423561692237854,
+            "observed_mean": 0.4235617220401764,
+            "predicted_mean": 4.8700339760898714e-08,
+            "voxels_per_view": 68921
+          }
+        }
+      },
+      "per_holdout_view_after_global_gain": {
+        "1_45_0": {
+          "inner_neighborhood": {
+            "rmse": 2.281134605407715,
+            "nrmse": 0.976905882358551,
+            "mae": 0.9876907467842102,
+            "observed_mean": 1.0506190061569214,
+            "predicted_mean": 0.24891601502895355,
+            "voxels_per_view": 334
+          },
+          "inner_surface_band": {
+            "rmse": 1.9750384092330933,
+            "nrmse": 0.9790537357330322,
+            "mae": 0.7659119963645935,
+            "observed_mean": 0.8176546096801758,
+            "predicted_mean": 0.2437909096479416,
+            "voxels_per_view": 285
+          },
+          "outer_surface_band": {
+            "rmse": 1.0249344110488892,
+            "nrmse": 0.9593284726142883,
+            "mae": 0.4380660355091095,
+            "observed_mean": 0.482848584651947,
+            "predicted_mean": 0.16914992034435272,
+            "voxels_per_view": 1904
+          },
+          "full_field": {
+            "rmse": 0.8881510496139526,
+            "nrmse": 0.9458848834037781,
+            "mae": 0.328125536441803,
+            "observed_mean": 0.38662609457969666,
+            "predicted_mean": 0.1450844407081604,
+            "voxels_per_view": 68921
+          }
+        },
+        "6_270_0": {
+          "inner_neighborhood": {
+            "rmse": 1.7546577453613281,
+            "nrmse": 0.7991216778755188,
+            "mae": 0.7756751775741577,
+            "observed_mean": 1.0054221153259277,
+            "predicted_mean": 0.25280725955963135,
+            "voxels_per_view": 334
+          },
+          "inner_surface_band": {
+            "rmse": 1.5054442882537842,
+            "nrmse": 0.8035926222801208,
+            "mae": 0.6330254673957825,
+            "observed_mean": 0.80804842710495,
+            "predicted_mean": 0.194879412651062,
+            "voxels_per_view": 285
+          },
+          "outer_surface_band": {
+            "rmse": 1.0098111629486084,
+            "nrmse": 0.8099084496498108,
+            "mae": 0.4079881012439728,
+            "observed_mean": 0.5109042525291443,
+            "predicted_mean": 0.11507327854633331,
+            "voxels_per_view": 1904
+          },
+          "full_field": {
+            "rmse": 0.8092998266220093,
+            "nrmse": 0.8034065961837769,
+            "mae": 0.3350571393966675,
+            "observed_mean": 0.4235617220401764,
+            "predicted_mean": 0.09363789856433868,
+            "voxels_per_view": 68921
+          }
+        }
+      },
+      "coarse_ray_profile": {
+        "inner_surface_band": {
+          "transmittance_quantiles": [
+            0.00246274471282959,
+            0.07226398587226868,
+            0.24747907519340526
+          ],
+          "alpha_quantiles": [
+            0.0013991997111588719,
+            0.16102582961320877,
+            0.7599653899669648
+          ],
+          "samples": 20
+        },
+        "outer_surface_band": {
+          "transmittance_quantiles": [
+            0.11161429286003116,
+            0.5356461405754089,
+            0.7094595909118652
+          ],
+          "alpha_quantiles": [
+            1.555006492708344e-05,
+            0.0033677411265671253,
+            0.4130889743566512
+          ],
+          "samples": 280
+        }
+      }
+    },
+    "shell_and_true_inner": {
+      "reflection_initial_sha256": "8bbaef00594e383cc0e51cbd746489d959f03a396c02fded250941f6cfe506e7",
+      "first_30_mean_sampled_mf_loss": 0.5704128642876943,
+      "last_30_mean_sampled_mf_loss": 0.4767473618189494,
+      "final_sampled_mf_loss_per_view": [
+        0.4677710235118866,
+        0.45589545369148254,
+        0.5282102227210999,
+        0.43889445066452026,
+        0.443495512008667,
+        0.5088462829589844,
+        0.47325578331947327,
+        0.4732666313648224
+      ],
+      "fit_view_metrics": {
+        "inner_neighborhood": {
+          "rmse": 2.2231318950653076,
+          "nrmse": 0.9999998807907104,
+          "mae": 1.0272178649902344,
+          "observed_mean": 1.027218222618103,
+          "predicted_mean": 3.6068954045731516e-07,
+          "voxels_per_view": 334
+        },
+        "inner_surface_band": {
+          "rmse": 1.8292235136032104,
+          "nrmse": 0.9999998807907104,
+          "mae": 0.7860775589942932,
+          "observed_mean": 0.7860779762268066,
+          "predicted_mean": 3.438752003148693e-07,
+          "voxels_per_view": 285
+        },
+        "outer_surface_band": {
+          "rmse": 1.243058681488037,
+          "nrmse": 0.9999998211860657,
+          "mae": 0.5194083452224731,
+          "observed_mean": 0.5194085836410522,
+          "predicted_mean": 2.643126890689018e-07,
+          "voxels_per_view": 1904
+        },
+        "full_field": {
+          "rmse": 0.95866459608078,
+          "nrmse": 0.9999998211860657,
+          "mae": 0.4022204279899597,
+          "observed_mean": 0.40222063660621643,
+          "predicted_mean": 2.2758429452096607e-07,
+          "voxels_per_view": 68921
+        }
+      },
+      "holdout_metrics": {
+        "inner_neighborhood": {
+          "rmse": 2.266467571258545,
+          "nrmse": 0.9999998807907104,
+          "mae": 1.0280203819274902,
+          "observed_mean": 1.0280206203460693,
+          "predicted_mean": 2.6728304192147334e-07,
+          "voxels_per_view": 334
+        },
+        "inner_surface_band": {
+          "rmse": 1.9466726779937744,
+          "nrmse": 0.9999998807907104,
+          "mae": 0.8128512501716614,
+          "observed_mean": 0.8128515481948853,
+          "predicted_mean": 2.7288578507977945e-07,
+          "voxels_per_view": 285
+        },
+        "outer_surface_band": {
+          "rmse": 1.1610370874404907,
+          "nrmse": 0.9999998807907104,
+          "mae": 0.49687618017196655,
+          "observed_mean": 0.49687644839286804,
+          "predicted_mean": 2.447550286888145e-07,
+          "voxels_per_view": 1904
+        },
+        "full_field": {
+          "rmse": 0.9737493395805359,
+          "nrmse": 0.9999997615814209,
+          "mae": 0.4050936996936798,
+          "observed_mean": 0.4050939083099365,
+          "predicted_mean": 2.1785835713217239e-07,
+          "voxels_per_view": 68921
+        }
+      },
+      "global_gain_fit_on_six_views": 738010.7880383467,
+      "holdout_metrics_after_global_gain": {
+        "inner_neighborhood": {
+          "rmse": 2.149250030517578,
+          "nrmse": 0.9482817649841309,
+          "mae": 0.9492705464363098,
+          "observed_mean": 1.0280206203460693,
+          "predicted_mean": 0.19725777208805084,
+          "voxels_per_view": 334
+        },
+        "inner_surface_band": {
+          "rmse": 1.834317684173584,
+          "nrmse": 0.9422834515571594,
+          "mae": 0.7452486157417297,
+          "observed_mean": 0.8128515481948853,
+          "predicted_mean": 0.20139265060424805,
+          "voxels_per_view": 285
+        },
+        "outer_surface_band": {
+          "rmse": 1.0883065462112427,
+          "nrmse": 0.9373571872711182,
+          "mae": 0.4618297219276428,
+          "observed_mean": 0.49687644839286804,
+          "predicted_mean": 0.1806318461894989,
+          "voxels_per_view": 1904
+        },
+        "full_field": {
+          "rmse": 0.910160481929779,
+          "nrmse": 0.9346966743469238,
+          "mae": 0.3656254708766937,
+          "observed_mean": 0.4050939083099365,
+          "predicted_mean": 0.1607818305492401,
+          "voxels_per_view": 68921
+        }
+      },
+      "per_holdout_view": {
+        "1_45_0": {
+          "inner_neighborhood": {
+            "rmse": 2.3350605964660645,
+            "nrmse": 0.9999998807907104,
+            "mae": 1.0506186485290527,
+            "observed_mean": 1.0506190061569214,
+            "predicted_mean": 4.0350849417336576e-07,
+            "voxels_per_view": 334
+          },
+          "inner_surface_band": {
+            "rmse": 2.0172932147979736,
+            "nrmse": 1.0,
+            "mae": 0.8176541328430176,
+            "observed_mean": 0.8176546096801758,
+            "predicted_mean": 4.267903079835378e-07,
+            "voxels_per_view": 285
+          },
+          "outer_surface_band": {
+            "rmse": 1.0683870315551758,
+            "nrmse": 0.9999996423721313,
+            "mae": 0.482848197221756,
+            "observed_mean": 0.482848584651947,
+            "predicted_mean": 4.026411488666781e-07,
+            "voxels_per_view": 1904
+          },
+          "full_field": {
+            "rmse": 0.9389629364013672,
+            "nrmse": 0.9999997615814209,
+            "mae": 0.386625736951828,
+            "observed_mean": 0.38662609457969666,
+            "predicted_mean": 3.5678607446243404e-07,
+            "voxels_per_view": 68921
+          }
+        },
+        "6_270_0": {
+          "inner_neighborhood": {
+            "rmse": 2.195732593536377,
+            "nrmse": 0.9999998807907104,
+            "mae": 1.0054221153259277,
+            "observed_mean": 1.0054221153259277,
+            "predicted_mean": 1.3105761809129035e-07,
+            "voxels_per_view": 334
+          },
+          "inner_surface_band": {
+            "rmse": 1.8733922243118286,
+            "nrmse": 0.9999999403953552,
+            "mae": 0.8080483675003052,
+            "observed_mean": 0.80804842710495,
+            "predicted_mean": 1.1898125507059376e-07,
+            "voxels_per_view": 285
+          },
+          "outer_surface_band": {
+            "rmse": 1.2468211650848389,
+            "nrmse": 0.9999998211860657,
+            "mae": 0.5109041929244995,
+            "observed_mean": 0.5109042525291443,
+            "predicted_mean": 8.686885877295936e-08,
+            "voxels_per_view": 1904
+          },
+          "full_field": {
+            "rmse": 1.0073351860046387,
+            "nrmse": 0.9999998807907104,
+            "mae": 0.4235616624355316,
+            "observed_mean": 0.4235617220401764,
+            "predicted_mean": 7.893064690733809e-08,
+            "voxels_per_view": 68921
+          }
+        }
+      },
+      "per_holdout_view_after_global_gain": {
+        "1_45_0": {
+          "inner_neighborhood": {
+            "rmse": 2.2657620906829834,
+            "nrmse": 0.9703224897384644,
+            "mae": 0.986670970916748,
+            "observed_mean": 1.0506190061569214,
+            "predicted_mean": 0.29779359698295593,
+            "voxels_per_view": 334
+          },
+          "inner_surface_band": {
+            "rmse": 1.9563764333724976,
+            "nrmse": 0.969802737236023,
+            "mae": 0.7666712999343872,
+            "observed_mean": 0.8176546096801758,
+            "predicted_mean": 0.3149758279323578,
+            "voxels_per_view": 285
+          },
+          "outer_surface_band": {
+            "rmse": 1.0436571836471558,
+            "nrmse": 0.9768527746200562,
+            "mae": 0.468802273273468,
+            "observed_mean": 0.482848584651947,
+            "predicted_mean": 0.2971535623073578,
+            "voxels_per_view": 1904
+          },
+          "full_field": {
+            "rmse": 0.91881263256073,
+            "nrmse": 0.9785395860671997,
+            "mae": 0.361882746219635,
+            "observed_mean": 0.38662609457969666,
+            "predicted_mean": 0.2633119821548462,
+            "voxels_per_view": 68921
+          }
+        },
+        "6_270_0": {
+          "inner_neighborhood": {
+            "rmse": 2.0260486602783203,
+            "nrmse": 0.9227209091186523,
+            "mae": 0.9118701815605164,
+            "observed_mean": 1.0054221153259277,
+            "predicted_mean": 0.09672194719314575,
+            "voxels_per_view": 334
+          },
+          "inner_surface_band": {
+            "rmse": 1.7035354375839233,
+            "nrmse": 0.9093319177627563,
+            "mae": 0.723825991153717,
+            "observed_mean": 0.80804842710495,
+            "predicted_mean": 0.08780945837497711,
+            "voxels_per_view": 285
+          },
+          "outer_surface_band": {
+            "rmse": 1.1311949491500854,
+            "nrmse": 0.9072630405426025,
+            "mae": 0.45485720038414,
+            "observed_mean": 0.5109042525291443,
+            "predicted_mean": 0.0641101524233818,
+            "voxels_per_view": 1904
+          },
+          "full_field": {
+            "rmse": 0.9014252424240112,
+            "nrmse": 0.8948611617088318,
+            "mae": 0.3693682551383972,
+            "observed_mean": 0.4235617220401764,
+            "predicted_mean": 0.05825166776776314,
+            "voxels_per_view": 68921
+          }
+        }
+      },
+      "coarse_ray_profile": {
+        "inner_surface_band": {
+          "transmittance_quantiles": [
+            0.07749138474464416,
+            0.10880506038665771,
+            0.32054266333580017
+          ],
+          "alpha_quantiles": [
+            1.745161189319333e-05,
+            0.012388443574309349,
+            0.3151820421218876
+          ],
+          "samples": 20
+        },
+        "outer_surface_band": {
+          "transmittance_quantiles": [
+            0.11059603691101079,
+            0.5356461405754089,
+            0.7094595909118652
+          ],
+          "alpha_quantiles": [
+            1.555006492708344e-05,
+            0.0033677411265671253,
+            0.4130889743566512
+          ],
+          "samples": 280
+        }
+      }
+    }
+  },
+  "holdout_nrmse_delta_nested_minus_shell": {
+    "inner_neighborhood": 0.0,
+    "inner_surface_band": -1.1920928955078125e-07,
+    "outer_surface_band": -1.1920928955078125e-07,
+    "full_field": -1.1920928955078125e-07
+  },
+  "holdout_nrmse_delta_after_global_gain": {
+    "inner_neighborhood": 0.05041170120239258,
+    "inner_surface_band": 0.040226638317108154,
+    "outer_surface_band": 0.06107097864151001,
+    "full_field": 0.062151312828063965
+  }
+}

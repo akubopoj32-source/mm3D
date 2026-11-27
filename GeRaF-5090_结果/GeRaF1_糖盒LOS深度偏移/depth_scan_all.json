@@ -1,0 +1,916 @@
+{
+  "checkpoint": "E:\\DeskTop\\\u6beb\u7c73\u6ce2\u4e09\u7ef4\u91cd\u5efa\u590d\u73b0\\GeRaF-5090_\u7ed3\u679c\\GeRaF1_\u7cd6\u76d2LOS\u52a0\u5bc6\u5bf9\u7167\\geraf1\\checkpoint.pth",
+  "checkpoint_steps": 240,
+  "reference": "E:\\DeskTop\\\u6beb\u7c73\u6ce2\u4e09\u7ef4\u91cd\u5efa\u590d\u73b0\\mmNorm_\u771f\u503c\u8bc4\u4f30\\004_sugar_box\\sugar_box_optical_reference.ply",
+  "chirps": 16384,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "mask_enabled": false,
+  "samples_in_offset_average": 6,
+  "common_xy_cells": 358,
+  "rf_recipe": "Final bank after a complete simulated ADC refresh on each fixed ray batch",
+  "offset_positive": "Increasing radar-frame z",
+  "geometry_uses_offset_only": true,
+  "verified_rigid_sdf_reflectivity_and_gradient": true,
+  "state": "complete",
+  "offsets": [
+    {
+      "offset_mm": -30,
+      "mf_l2_mean": 2.095304290453593,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 2.286993980407715,
+          "delta_vs_zero": 0.3225003480911255,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 2.744737386703491,
+          "delta_vs_zero": -0.27338600158691406,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 1.978636622428894,
+          "delta_vs_zero": -1.6685606241226196,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.7487194538116455,
+          "delta_vs_zero": 0.2757406234741211,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 2.217432737350464,
+          "delta_vs_zero": 0.6485129594802856,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 1.5953055620193481,
+          "delta_vs_zero": 0.11890196800231934,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.0,
+        "recall_15mm": 0.0,
+        "fscore_15mm": 0.0,
+        "bidirectional_mean_mm": 56.2065553764872,
+        "reference_to_surface_median_mm": 55.03245248412527
+      },
+      "signed_z_median_mm": -60.31026252391817,
+      "absolute_z_median_mm": 60.31026252391817,
+      "mesh_z_bounds_mm": [
+        -535.5999755859375,
+        -436.2504768371582
+      ]
+    },
+    {
+      "offset_mm": -25,
+      "mf_l2_mean": 1.67368084192276,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 1.982852578163147,
+          "delta_vs_zero": 0.018358945846557617,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 1.8719934225082397,
+          "delta_vs_zero": -1.1461299657821655,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 1.3106008768081665,
+          "delta_vs_zero": -2.336596369743347,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.8059488534927368,
+          "delta_vs_zero": 0.3329700231552124,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 1.6328682899475098,
+          "delta_vs_zero": 0.06394851207733154,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 1.4378210306167603,
+          "delta_vs_zero": -0.038582563400268555,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.0,
+        "recall_15mm": 0.0,
+        "fscore_15mm": 0.0,
+        "bidirectional_mean_mm": 51.70365263892276,
+        "reference_to_surface_median_mm": 50.589568265196405
+      },
+      "signed_z_median_mm": -55.31026252391817,
+      "absolute_z_median_mm": 55.31026252391817,
+      "mesh_z_bounds_mm": [
+        -530.5999755859375,
+        -431.2504768371582
+      ]
+    },
+    {
+      "offset_mm": -20,
+      "mf_l2_mean": 2.3869205514589944,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 2.711533784866333,
+          "delta_vs_zero": 0.7470401525497437,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 2.099423408508301,
+          "delta_vs_zero": -0.9186999797821045,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 2.397078514099121,
+          "delta_vs_zero": -1.2501187324523926,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.9924720525741577,
+          "delta_vs_zero": 0.5194932222366333,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 2.556417226791382,
+          "delta_vs_zero": 0.9874974489212036,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 2.564598321914673,
+          "delta_vs_zero": 1.088194727897644,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.0,
+        "recall_15mm": 0.0,
+        "fscore_15mm": 0.0,
+        "bidirectional_mean_mm": 47.231355397356296,
+        "reference_to_surface_median_mm": 46.390822872163284
+      },
+      "signed_z_median_mm": -50.31026252391817,
+      "absolute_z_median_mm": 50.31026252391817,
+      "mesh_z_bounds_mm": [
+        -525.5999755859375,
+        -426.2504768371582
+      ]
+    },
+    {
+      "offset_mm": -15,
+      "mf_l2_mean": 1.8400967717170715,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 2.6586365699768066,
+          "delta_vs_zero": 0.6941429376602173,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 1.3174777030944824,
+          "delta_vs_zero": -1.7006456851959229,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 1.5186117887496948,
+          "delta_vs_zero": -2.128585457801819,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 2.5230355262756348,
+          "delta_vs_zero": 1.0500566959381104,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 1.5877416133880615,
+          "delta_vs_zero": 0.0188218355178833,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 1.435077428817749,
+          "delta_vs_zero": -0.041326165199279785,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.0,
+        "recall_15mm": 0.0,
+        "fscore_15mm": 0.0,
+        "bidirectional_mean_mm": 42.78956565383481,
+        "reference_to_surface_median_mm": 42.24132309109558
+      },
+      "signed_z_median_mm": -45.31026252391817,
+      "absolute_z_median_mm": 45.31026252391817,
+      "mesh_z_bounds_mm": [
+        -520.5999755859375,
+        -421.2504768371582
+      ]
+    },
+    {
+      "offset_mm": -10,
+      "mf_l2_mean": 1.622510512669881,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 1.4380236864089966,
+          "delta_vs_zero": -0.5264699459075928,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 1.5706802606582642,
+          "delta_vs_zero": -1.4474431276321411,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 1.738843321800232,
+          "delta_vs_zero": -1.9083539247512817,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.6147634983062744,
+          "delta_vs_zero": 0.14178466796875,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 1.6844545602798462,
+          "delta_vs_zero": 0.11553478240966797,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 1.6882977485656738,
+          "delta_vs_zero": 0.21189415454864502,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.0,
+        "recall_15mm": 0.0,
+        "fscore_15mm": 0.0,
+        "bidirectional_mean_mm": 38.373893863368124,
+        "reference_to_surface_median_mm": 38.22967125050404
+      },
+      "signed_z_median_mm": -40.31026252391817,
+      "absolute_z_median_mm": 40.31026252391817,
+      "mesh_z_bounds_mm": [
+        -515.5999755859375,
+        -416.2504768371582
+      ]
+    },
+    {
+      "offset_mm": -5,
+      "mf_l2_mean": 1.8634602228800456,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 2.287653684616089,
+          "delta_vs_zero": 0.3231600522994995,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 1.5434216260910034,
+          "delta_vs_zero": -1.4747017621994019,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 1.4301929473876953,
+          "delta_vs_zero": -2.2170042991638184,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.2147654294967651,
+          "delta_vs_zero": -0.2582134008407593,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 2.2477681636810303,
+          "delta_vs_zero": 0.678848385810852,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 2.4569594860076904,
+          "delta_vs_zero": 0.9805558919906616,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.0,
+        "recall_15mm": 0.0,
+        "fscore_15mm": 0.0,
+        "bidirectional_mean_mm": 33.997348718895125,
+        "reference_to_surface_median_mm": 34.14602790262534
+      },
+      "signed_z_median_mm": -35.31026252391817,
+      "absolute_z_median_mm": 35.31026252391817,
+      "mesh_z_bounds_mm": [
+        -510.5999755859375,
+        -411.2504768371582
+      ]
+    },
+    {
+      "offset_mm": 0,
+      "mf_l2_mean": 2.1913527448972068,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 1.9644936323165894,
+          "delta_vs_zero": 0.0,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 3.0181233882904053,
+          "delta_vs_zero": 0.0,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 3.6471972465515137,
+          "delta_vs_zero": 0.0,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.4729788303375244,
+          "delta_vs_zero": 0.0,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 1.5689197778701782,
+          "delta_vs_zero": 0.0,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 1.4764035940170288,
+          "delta_vs_zero": 0.0,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.008379888268156424,
+        "recall_15mm": 0.0029154518950437317,
+        "fscore_15mm": 0.0043258832011535695,
+        "bidirectional_mean_mm": 29.654374399352182,
+        "reference_to_surface_median_mm": 30.48604025984325
+      },
+      "signed_z_median_mm": -30.310262523918162,
+      "absolute_z_median_mm": 30.310262523918162,
+      "mesh_z_bounds_mm": [
+        -505.5999755859375,
+        -406.2504768371582
+      ]
+    },
+    {
+      "offset_mm": 5,
+      "mf_l2_mean": 1.6534273823102315,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 1.3068009614944458,
+          "delta_vs_zero": -0.6576926708221436,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 1.8934838771820068,
+          "delta_vs_zero": -1.1246395111083984,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 1.3955061435699463,
+          "delta_vs_zero": -2.2516911029815674,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.487668514251709,
+          "delta_vs_zero": 0.01468968391418457,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 2.062267780303955,
+          "delta_vs_zero": 0.49334800243377686,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 1.7748370170593262,
+          "delta_vs_zero": 0.29843342304229736,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.164804469273743,
+        "recall_15mm": 0.11661807580174927,
+        "fscore_15mm": 0.1365859304916515,
+        "bidirectional_mean_mm": 25.357107710947147,
+        "reference_to_surface_median_mm": 26.638063659559652
+      },
+      "signed_z_median_mm": -25.310262523918162,
+      "absolute_z_median_mm": 25.310262523918162,
+      "mesh_z_bounds_mm": [
+        -500.5999755859375,
+        -401.2504768371582
+      ]
+    },
+    {
+      "offset_mm": 10,
+      "mf_l2_mean": 2.1548327008883157,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 1.6020148992538452,
+          "delta_vs_zero": -0.36247873306274414,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 3.2671117782592773,
+          "delta_vs_zero": 0.24898838996887207,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 2.7183330059051514,
+          "delta_vs_zero": -0.9288642406463623,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.3928439617156982,
+          "delta_vs_zero": -0.08013486862182617,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 2.50044846534729,
+          "delta_vs_zero": 0.9315286874771118,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 1.4482440948486328,
+          "delta_vs_zero": -0.028159499168395996,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.2430167597765363,
+        "recall_15mm": 0.23177842565597667,
+        "fscore_15mm": 0.23726458783575177,
+        "bidirectional_mean_mm": 21.12611580306702,
+        "reference_to_surface_median_mm": 22.635005182025612
+      },
+      "signed_z_median_mm": -20.310262523918162,
+      "absolute_z_median_mm": 20.310262523918162,
+      "mesh_z_bounds_mm": [
+        -495.5999755859375,
+        -396.2504768371582
+      ]
+    },
+    {
+      "offset_mm": 15,
+      "mf_l2_mean": 1.8760483662287395,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 1.3338522911071777,
+          "delta_vs_zero": -0.6306413412094116,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 2.289827346801758,
+          "delta_vs_zero": -0.7282960414886475,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 1.9096381664276123,
+          "delta_vs_zero": -1.7375590801239014,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 2.025192975997925,
+          "delta_vs_zero": 0.5522141456604004,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 1.5703811645507812,
+          "delta_vs_zero": 0.0014613866806030273,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 2.1273982524871826,
+          "delta_vs_zero": 0.6509946584701538,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.5027932960893855,
+        "recall_15mm": 0.33527696793002915,
+        "fscore_15mm": 0.40229326596054804,
+        "bidirectional_mean_mm": 16.94570818656631,
+        "reference_to_surface_median_mm": 18.686340154691216
+      },
+      "signed_z_median_mm": -15.310262523918164,
+      "absolute_z_median_mm": 15.310262523918164,
+      "mesh_z_bounds_mm": [
+        -490.5999755859375,
+        -391.2504768371582
+      ]
+    },
+    {
+      "offset_mm": 20,
+      "mf_l2_mean": 2.0835485259691873,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 1.4778861999511719,
+          "delta_vs_zero": -0.4866074323654175,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 3.4501900672912598,
+          "delta_vs_zero": 0.4320666790008545,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 2.0303468704223633,
+          "delta_vs_zero": -1.6168503761291504,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.5706448554992676,
+          "delta_vs_zero": 0.09766602516174316,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 1.7360948324203491,
+          "delta_vs_zero": 0.1671750545501709,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 2.236128330230713,
+          "delta_vs_zero": 0.7597247362136841,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.6536312849162011,
+        "recall_15mm": 0.5102040816326531,
+        "fscore_15mm": 0.5730799373040752,
+        "bidirectional_mean_mm": 13.28662378896783,
+        "reference_to_surface_median_mm": 14.692476172375628
+      },
+      "signed_z_median_mm": -10.310262523918164,
+      "absolute_z_median_mm": 10.310262523918164,
+      "mesh_z_bounds_mm": [
+        -485.5999755859375,
+        -386.2504768371582
+      ]
+    },
+    {
+      "offset_mm": 25,
+      "mf_l2_mean": 2.267528474330902,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 2.15229868888855,
+          "delta_vs_zero": 0.18780505657196045,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 2.63374662399292,
+          "delta_vs_zero": -0.38437676429748535,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 2.6442689895629883,
+          "delta_vs_zero": -1.0029282569885254,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.9683330059051514,
+          "delta_vs_zero": 0.49535417556762695,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 3.063894510269165,
+          "delta_vs_zero": 1.4949747323989868,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 1.1426290273666382,
+          "delta_vs_zero": -0.3337745666503906,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.8938547486033519,
+        "recall_15mm": 0.5947521865889213,
+        "fscore_15mm": 0.7142544531489342,
+        "bidirectional_mean_mm": 10.61372435505878,
+        "reference_to_surface_median_mm": 11.693548555075495
+      },
+      "signed_z_median_mm": -5.310262523918164,
+      "absolute_z_median_mm": 6.915388669357318,
+      "mesh_z_bounds_mm": [
+        -480.5999755859375,
+        -381.2504768371582
+      ]
+    },
+    {
+      "offset_mm": 30,
+      "mf_l2_mean": 2.0509994626045227,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 1.8757888078689575,
+          "delta_vs_zero": -0.08870482444763184,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 1.8509119749069214,
+          "delta_vs_zero": -1.1672114133834839,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 2.4949796199798584,
+          "delta_vs_zero": -1.1522176265716553,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.8962372541427612,
+          "delta_vs_zero": 0.4232584238052368,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 1.479414939880371,
+          "delta_vs_zero": -0.08950483798980713,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 2.7086641788482666,
+          "delta_vs_zero": 1.2322605848312378,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.9860335195530726,
+        "recall_15mm": 0.717201166180758,
+        "fscore_15mm": 0.8304015835751887,
+        "bidirectional_mean_mm": 8.94927721312893,
+        "reference_to_surface_median_mm": 10.029370077726583
+      },
+      "signed_z_median_mm": -0.3102625239181638,
+      "absolute_z_median_mm": 7.34530523265839,
+      "mesh_z_bounds_mm": [
+        -475.5999755859375,
+        -376.2504768371582
+      ]
+    },
+    {
+      "offset_mm": 35,
+      "mf_l2_mean": 2.3477216561635337,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 1.4176790714263916,
+          "delta_vs_zero": -0.5468145608901978,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 3.855595350265503,
+          "delta_vs_zero": 0.8374719619750977,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 1.574177622795105,
+          "delta_vs_zero": -2.0730196237564087,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.6853679418563843,
+          "delta_vs_zero": 0.21238911151885986,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 2.359637975692749,
+          "delta_vs_zero": 0.7907181978225708,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 3.1938719749450684,
+          "delta_vs_zero": 1.7174683809280396,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.8435754189944135,
+        "recall_15mm": 0.7478134110787172,
+        "fscore_15mm": 0.7928131700552165,
+        "bidirectional_mean_mm": 9.118088922143606,
+        "reference_to_surface_median_mm": 8.654193855410536
+      },
+      "signed_z_median_mm": 4.689737476081836,
+      "absolute_z_median_mm": 5.9239331590271185,
+      "mesh_z_bounds_mm": [
+        -470.5999755859375,
+        -371.2504768371582
+      ]
+    },
+    {
+      "offset_mm": 40,
+      "mf_l2_mean": 2.0468602577845254,
+      "rf_batches": [
+        {
+          "seed": 12345,
+          "loss": 1.5947206020355225,
+          "delta_vs_zero": -0.3697730302810669,
+          "target_points": 570
+        },
+        {
+          "seed": 12346,
+          "loss": 2.5115807056427,
+          "delta_vs_zero": -0.5065426826477051,
+          "target_points": 491
+        },
+        {
+          "seed": 12347,
+          "loss": 3.2539985179901123,
+          "delta_vs_zero": -0.39319872856140137,
+          "target_points": 514
+        },
+        {
+          "seed": 12348,
+          "loss": 1.4089909791946411,
+          "delta_vs_zero": -0.0639878511428833,
+          "target_points": 531
+        },
+        {
+          "seed": 12349,
+          "loss": 1.5878183841705322,
+          "delta_vs_zero": 0.018898606300354004,
+          "target_points": 545
+        },
+        {
+          "seed": 12350,
+          "loss": 1.924052357673645,
+          "delta_vs_zero": 0.4476487636566162,
+          "target_points": 522
+        }
+      ],
+      "geometry": {
+        "visible_points": 358,
+        "precision_15mm": 0.7737430167597765,
+        "recall_15mm": 0.7215743440233237,
+        "fscore_15mm": 0.746748649355176,
+        "bidirectional_mean_mm": 10.469616764909977,
+        "reference_to_surface_median_mm": 10.13948198467977
+      },
+      "signed_z_median_mm": 9.689737476081836,
+      "absolute_z_median_mm": 9.898800838012692,
+      "mesh_z_bounds_mm": [
+        -465.5999755859375,
+        -366.2504768371582
+      ]
+    }
+  ],
+  "verified_cache_only_bank_passes": true,
+  "elapsed_s": 151.54641430001357,
+  "minimizers_mm": {
+    "mf_l2": -10,
+    "bidirectional_mean": 30,
+    "abs_z_median": 35,
+    "fscore_15mm": 30
+  },
+  "verified_same_targets_and_valid_mask_at_all_offsets": true,
+  "verified_zero_offset_matches_archived_rf_batches": true,
+  "original_minimizers_mm": {
+    "mf_l2": -10,
+    "bidirectional_mean": 30,
+    "abs_z_median": 35,
+    "fscore_15mm": 30
+  },
+  "per_seed_comparison": [
+    {
+      "seed": 12345,
+      "best_offset_mm": 5,
+      "rf_at_optical_minimum_minus_rf_at_mean_rf_minimum": 0.43776512145996094,
+      "rf_at_optical_minimum_minus_rf_at_zero": -0.08870482444763184
+    },
+    {
+      "seed": 12346,
+      "best_offset_mm": -15,
+      "rf_at_optical_minimum_minus_rf_at_mean_rf_minimum": 0.2802317142486572,
+      "rf_at_optical_minimum_minus_rf_at_zero": -1.1672114133834839
+    },
+    {
+      "seed": 12347,
+      "best_offset_mm": -25,
+      "rf_at_optical_minimum_minus_rf_at_mean_rf_minimum": 0.7561362981796265,
+      "rf_at_optical_minimum_minus_rf_at_zero": -1.1522176265716553
+    },
+    {
+      "seed": 12348,
+      "best_offset_mm": -5,
+      "rf_at_optical_minimum_minus_rf_at_mean_rf_minimum": 0.2814737558364868,
+      "rf_at_optical_minimum_minus_rf_at_zero": 0.4232584238052368
+    },
+    {
+      "seed": 12349,
+      "best_offset_mm": 30,
+      "rf_at_optical_minimum_minus_rf_at_mean_rf_minimum": -0.2050396203994751,
+      "rf_at_optical_minimum_minus_rf_at_zero": -0.08950483798980713
+    },
+    {
+      "seed": 12350,
+      "best_offset_mm": 25,
+      "rf_at_optical_minimum_minus_rf_at_mean_rf_minimum": 1.0203664302825928,
+      "rf_at_optical_minimum_minus_rf_at_zero": 1.2322605848312378
+    }
+  ],
+  "verified_zero_matches_between_scans": true,
+  "scan_reports": [
+    "depth_scan.json",
+    "negative_extension\\depth_scan.json"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "state": "complete",
+  "source_files_sha256": {
+    "results\\los\\reproduced.ply": "8f99f47b5e883a94ac2a6bb5aa082a4ea8b66dd250e18b2de23b0c88aae4b26e",
+    "mmNorm_\u771f\u503c\u8bc4\u4f30\\spoon_optical_ycb_reference.ply": "7227496709a4c4c7f9489cf040181e35597e1b9e5a89ad35eccbca246dcfc1f1",
+    "results\\nlos\\reproduced.ply": "b08758a6dd36c56e05f571fe1da15c14154a2c216c3cc90a9c70d7a13516f0cd",
+    "results\\sugar_box\\los\\reproduced.ply": "93c6caa71ef3813c902208fc5113191e8998b013d1084f26ff5641f91c188095",
+    "mmNorm_\u771f\u503c\u8bc4\u4f30\\004_sugar_box\\sugar_box_optical_reference.ply": "867082767946d89333f94282a51e42bf414fb97909ba1f44e28268776305e7bb",
+    "results\\sugar_box\\nlos\\reproduced.ply": "e0d9168d816906188a6d3d1b6f8a976eab98466531326671e7b447c4a5adf9e8"
+  },
+  "cases": [
+    {
+      "object": "spoon",
+      "condition": "los",
+      "reconstructed_points": 4972,
+      "reference_points": 4108,
+      "shape_fscore_15mm": 0.9632709027471495,
+      "raw_fscore_15mm": 1.0,
+      "position_error_p80_mm": 7.50409599999996,
+      "signed_shape_compensation_mm": 7.50409599999996,
+      "raw_point_error_median_mm": 4.184253551469956,
+      "raw_point_error_p90_mm": 9.372614428970007
+    },
+    {
+      "object": "spoon",
+      "condition": "nlos",
+      "reconstructed_points": 4555,
+      "reference_points": 4108,
+      "shape_fscore_15mm": 0.956522404593865,
+      "raw_fscore_15mm": 1.0,
+      "position_error_p80_mm": 7.50409599999996,
+      "signed_shape_compensation_mm": 7.50409599999996,
+      "raw_point_error_median_mm": 3.579559184676249,
+      "raw_point_error_p90_mm": 9.806501132214175
+    },
+    {
+      "object": "sugar_box",
+      "condition": "los",
+      "reconstructed_points": 32126,
+      "reference_points": 15184,
+      "shape_fscore_15mm": 0.9979872636684595,
+      "raw_fscore_15mm": 0.9986150497922575,
+      "position_error_p80_mm": 1.4030320000000263,
+      "signed_shape_compensation_mm": 1.4030320000000263,
+      "raw_point_error_median_mm": 1.3880074489560976,
+      "raw_point_error_p90_mm": 3.5032745331265565
+    },
+    {
+      "object": "sugar_box",
+      "condition": "nlos",
+      "reconstructed_points": 31782,
+      "reference_points": 15184,
+      "shape_fscore_15mm": 0.9979542004883523,
+      "raw_fscore_15mm": 0.9986480693771227,
+      "position_error_p80_mm": 1.4030320000000263,
+      "signed_shape_compensation_mm": 1.4030320000000263,
+      "raw_point_error_median_mm": 1.5617286456060453,
+      "raw_point_error_p90_mm": 3.7711892666799565
+    }
+  ],
+  "metric_source": "https://laura-dodds.github.io/papers/mmNorm.pdf",
+  "paper_protocol": "Section 5 metrics and Section 6.2, 15 mm threshold, signed P80 z correction for shape",
+  "sample_scope": "Two objects with paired LOS/NLOS, four reconstructions",
+  "references": "Spoon uses an independently fitted YCB reference; sugar box uses measured LOS depth",
+  "original_paper_population": "61 objects, more than 110 experiments",
+  "paper_median_shape_fscore": 0.96
+}

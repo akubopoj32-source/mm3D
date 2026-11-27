@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "points_per_mesh": 5000,
+  "threshold_m": 0.01,
+  "seed": 42,
+  "prediction": "E:\\DeskTop\\\u6beb\u7c73\u6ce2\u4e09\u7ef4\u91cd\u5efa\u590d\u73b0\\GeRaF-5090_\u7ed3\u679c\\GeRaF1_\u5408\u6210\u504f\u5fc3\u7403\\geraf1\\full_box_mesh.ply",
+  "reference": "E:\\DeskTop\\\u6beb\u7c73\u6ce2\u4e09\u7ef4\u91cd\u5efa\u590d\u73b0\\GeRaF-5090_\u7ed3\u679c\\GeRaF1_\u5408\u6210\u504f\u5fc3\u7403\\reference.ply",
+  "alignment_transform": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "alignment_supplied": false,
+  "fixed_crop_bounds_m": null,
+  "cropped_triangle_count": [
+    7072,
+    5120
+  ],
+  "precision": 0.7322,
+  "recall": 0.9208,
+  "fscore": 0.8157407864488807,
+  "chamfer_squared_sum_m2": 0.0001182665842468401,
+  "chamfer_squared_sum_mm2": 118.2665842468401,
+  "chamfer_squared_mean_mm2": 59.13329212342005,
+  "bidirectional_mean_mm": 6.137639183503076,
+  "distance_units": "Input coordinates in metres. Squared Chamfer has area units.",
+  "protocol_scope": "Point counts and threshold match the paper. Dataset, crop and alignment require verification."
+}

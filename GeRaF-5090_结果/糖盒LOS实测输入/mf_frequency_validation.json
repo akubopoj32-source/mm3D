@@ -1,0 +1,67 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "chirp_indices": [
+    0,
+    8054,
+    16109,
+    24164,
+    32219,
+    40274,
+    48329,
+    56384
+  ],
+  "antenna_pairs": 32,
+  "adc_samples": 512,
+  "voxels": 75,
+  "frequency_scale_hz": 100000000,
+  "relative_error_limit": 0.002,
+  "by_frequency": {
+    "legacy": {
+      "fc_start_ghz": 77.37039999999999,
+      "checks": {
+        "direct": {
+          "complex_forward": 6.27948404045123e-05,
+          "complex_gradient": 0.00012852565520988328,
+          "passed": true
+        },
+        "mixed": {
+          "complex_forward": 6.27948404045123e-05,
+          "complex_gradient": 0.00020337246120134134,
+          "passed": true
+        },
+        "fft": {
+          "complex_forward": 5.9803908096767965e-05,
+          "complex_gradient": 7.799095704014503e-05,
+          "passed": true
+        }
+      }
+    },
+    "sugar_box": {
+      "fc_start_ghz": 77.5001,
+      "checks": {
+        "direct": {
+          "complex_forward": 9.214463871705995e-05,
+          "complex_gradient": 0.00013180570438779503,
+          "passed": true
+        },
+        "mixed": {
+          "complex_forward": 9.214463871705995e-05,
+          "complex_gradient": 0.00021773490830178052,
+          "passed": true
+        },
+        "fft": {
+          "complex_forward": 8.939936453720637e-05,
+          "complex_gradient": 9.06187046432346e-05,
+          "passed": true
+        }
+      }
+    }
+  },
+  "legacy_default_bitwise_equal": {
+    "direct": true,
+    "mixed": true,
+    "fft": true
+  },
+  "relative_forward_change_when_using_sugar_box_frequency": 1.9524348974227905,
+  "passed": true
+}

@@ -1,0 +1,159 @@
+Recomputing supervision from 16384 chirps, 65536 antenna pairs and 64 ADC samples per pair
+E:\DeskTop\���ײ���ά�ؽ�����\_tools\geraf-local-cuda\packages\torch\nn\utils\weight_norm.py:134: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+
+0_0_0:   0%|          | 0/8 [00:00<?, ?it/s]E:\DeskTop\���ײ���ά�ؽ�����\_tools\geraf-local-cuda\packages\torch\autograd\graph.py:769: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\cuda\CublasHandlePool.cpp:135.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+
+0_0_0:  12%|����        | 1/8 [00:00<00:02,  2.38it/s]
+0_0_0:  25%|������       | 2/8 [00:00<00:01,  4.12it/s]
+0_0_0:  50%|����������     | 4/8 [00:00<00:00,  7.88it/s]
+0_0_0:  88%|������������������ | 7/8 [00:00<00:00, 13.01it/s]
+0_0_0: 100%|��������������������| 8/8 [00:00<00:00,  9.87it/s]
+{"step": 1, "loss": 0.6060919165611267, "retained_fraction": 1.0}
+{"step": 100, "loss": 0.04865995794534683, "retained_fraction": 0.9898649274610439}
+{"step": 200, "loss": 0.04349426552653313, "retained_fraction": 0.9849133120023811}
+{"step": 240, "loss": 0.04123307764530182, "retained_fraction": 0.9826377062885098}
+E:\DeskTop\���ײ���ά�ؽ�����\_tools\geraf-local-cuda\packages\torch\nn\utils\weight_norm.py:134: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+100%|��������������������| 2/2 [00:00<00:00, 20.05it/s]
+{
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "steps": 240,
+  "seed": 42,
+  "data": "MITO real sugar-box LOS",
+  "training_apertures": 1,
+  "preparation": {
+    "chirps": 16384,
+    "antenna_pairs": 65536,
+    "sampling": {
+      "method": "one additional chirp per original acquisition-order stratum",
+      "previous_count": 8192,
+      "extra_seed": 43
+    },
+    "adc_polyphase_decimation": 8,
+    "max_roi_beat_hz": 337926.05452173116,
+    "adc_nyquist_hz": 625000.0,
+    "fc_start_ghz": 77.5001,
+    "selected_mf_peak_mm": [
+      145.00000000000003,
+      255.0,
+      -385.0
+    ],
+    "original_mf_peak_mm": [
+      175.0,
+      305.0,
+      -400.0
+    ],
+    "decimation_amplitude_correlation_on_probe": 0.9976911778094892,
+    "full_to_sampled_aperture_amplitude_correlation": 0.8288364158856415,
+    "mf_seconds": 28.550132800010033,
+    "radar_cfg": {
+      "numADCSample": 64,
+      "adcSampleRate": 1250000.0,
+      "sub_adc": 1,
+      "fc_start": 775.001,
+      "As_sci": 586116.0,
+      "trans_power": 114.74193572998047
+    },
+    "mf_shape": [
+      49,
+      49,
+      49
+    ],
+    "measured_amplitude_p99": 101.77155303955078
+  },
+  "ray_aperture": 6,
+  "antenna_banks": 8,
+  "normalization": "Measured MF divided by the control run's fixed amplitude scale.",
+  "comparison": "Frontmost z for each 5 mm XY grid cell. No post-hoc registration.",
+  "training": {
+    "views": 1,
+    "seconds": 241.77725650000502,
+    "samples": [
+      {
+        "step": 1,
+        "loss": 0.6060919165611267,
+        "retained_fraction": 1.0
+      },
+      {
+        "step": 100,
+        "loss": 0.04865995794534683,
+        "retained_fraction": 0.9898649274610439
+      },
+      {
+        "step": 200,
+        "loss": 0.04349426552653313,
+        "retained_fraction": 0.9849133120023811
+      },
+      {
+        "step": 240,
+        "loss": 0.04123307764530182,
+        "retained_fraction": 0.9826377062885098
+      }
+    ],
+    "surface": {
+      "grid": [
+        36,
+        36,
+        36
+      ],
+      "iso_level_m": 0.0,
+      "sdf_range_m": [
+        -0.016539961099624634,
+        0.09802338480949402
+      ],
+      "vertices": 4346,
+      "faces": 8478,
+      "checkpoint_reload": true
+    },
+    "fitted_log_power": 7.543854713439941
+  },
+  "geraf_mesh": {
+    "grid": [
+      61,
+      61,
+      61
+    ],
+    "bounds_m": [
+      0.06,
+      0.3,
+      0.125,
+      0.365,
+      -0.54,
+      -0.3
+    ],
+    "vertices": 4324,
+    "faces": 8644
+  },
+  "mf_baseline": {
+    "frames": 1,
+    "threshold": 37.742271423339844,
+    "threshold_method": "Otsu on summed MF",
+    "input_points": 13710,
+    "poisson_depth": 6,
+    "vertices": 25835,
+    "faces": 51740
+  },
+  "optical_visible_points": 686,
+  "metrics": {
+    "Matched filter + Poisson": {
+      "visible_points": 1726,
+      "precision_15mm": 0.07589803012746234,
+      "recall_15mm": 0.6428571428571429,
+      "fscore_15mm": 0.13576692768309534,
+      "bidirectional_mean_mm": 28.978157765666232,
+      "reference_to_surface_median_mm": 12.340548524688257
+    },
+    "GeRaF 1.0 adaptation": {
+      "visible_points": 358,
+      "precision_15mm": 0.008379888268156424,
+      "recall_15mm": 0.0029154518950437317,
+      "fscore_15mm": 0.0043258832011535695,
+      "bidirectional_mean_mm": 29.654374399352182,
+      "reference_to_surface_median_mm": 30.48604025984325
+    }
+  }
+}

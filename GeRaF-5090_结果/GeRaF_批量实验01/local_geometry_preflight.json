@@ -1,0 +1,67 @@
+{
+  "hardware": "RTX 3050 Laptop",
+  "supervision": "analytic ground-truth SDF",
+  "scene": "simplified occluding shell",
+  "conditions": [
+    {
+      "configuration": "geometry_original",
+      "steps": 200,
+      "seeds": 3,
+      "matched_inner": 3,
+      "any_inner_component": 3,
+      "inner_fscore_median": 1.0,
+      "outer_error_median_mm": 0.531355138368094,
+      "near_inner_probe_median_mm": 0.7616029728014447
+    },
+    {
+      "configuration": "geometry_original",
+      "steps": 600,
+      "seeds": 3,
+      "matched_inner": 3,
+      "any_inner_component": 3,
+      "inner_fscore_median": 1.0,
+      "outer_error_median_mm": 0.5854734470652275,
+      "near_inner_probe_median_mm": 0.5471603133785109
+    },
+    {
+      "configuration": "geometry_original",
+      "steps": 1200,
+      "seeds": 3,
+      "matched_inner": 3,
+      "any_inner_component": 3,
+      "inner_fscore_median": 1.0,
+      "outer_error_median_mm": 0.6258980897048596,
+      "near_inner_probe_median_mm": 0.26477095431719117
+    },
+    {
+      "configuration": "geometry_fourier",
+      "steps": 200,
+      "seeds": 3,
+      "matched_inner": 3,
+      "any_inner_component": 3,
+      "inner_fscore_median": 1.0,
+      "outer_error_median_mm": 0.9501522538215535,
+      "near_inner_probe_median_mm": 0.6881137615845099
+    },
+    {
+      "configuration": "geometry_fourier",
+      "steps": 600,
+      "seeds": 3,
+      "matched_inner": 3,
+      "any_inner_component": 3,
+      "inner_fscore_median": 1.0,
+      "outer_error_median_mm": 0.8317614882116732,
+      "near_inner_probe_median_mm": 1.0019886540453908
+    },
+    {
+      "configuration": "geometry_fourier",
+      "steps": 1200,
+      "seeds": 3,
+      "matched_inner": 3,
+      "any_inner_component": 3,
+      "inner_fscore_median": 1.0,
+      "outer_error_median_mm": 1.2993721711303365,
+      "near_inner_probe_median_mm": 0.20292272480409612
+    }
+  ]
+}

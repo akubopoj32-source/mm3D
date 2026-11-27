@@ -1,0 +1,222 @@
+Aligned 115 raw ADC files
+Read 25/115 ADC files
+Read 50/115 ADC files
+Read 75/115 ADC files
+Read 100/115 ADC files
+Read 115/115 ADC files
+Traceback (most recent call last):
+  File "C:\Users\����\AppData\Local\Temp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 731, in compile
+    nvrtc.compileProgram(self.ptr, options)
+  File "cupy_backends\\cuda\\libs\\nvrtc.pyx", line 125, in cupy_backends.cuda.libs.nvrtc.compileProgram
+  File "cupy_backends\\cuda\\libs\\nvrtc.pyx", line 138, in cupy_backends.cuda.libs.nvrtc.compileProgram
+  File "cupy_backends\\cuda\\libs\\nvrtc.pyx", line 53, in cupy_backends.cuda.libs.nvrtc.check_status
+cupy_backends.cuda.libs.nvrtc.NVRTCError: NVRTC_ERROR_COMPILATION (6)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\DeskTop\���ײ���ά�ؽ�����\GeRaF-SENS\tools\geraf_sugar_box_input.py", line 250, in <module>
+    main()
+  File "E:\DeskTop\���ײ���ά�ؽ�����\GeRaF-SENS\tools\geraf_sugar_box_input.py", line 214, in main
+    volume = sar_volume(args.mmnorm, axes, tx, offsets, real, imag, parameters, args.batch_chirps)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\DeskTop\���ײ���ά�ؽ�����\GeRaF-SENS\tools\geraf_sugar_box_input.py", line 123, in sar_volume
+    adc = cp.asarray(real[batch]) + 1j * cp.asarray(imag[batch])
+                                    ~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+  File "cupy\\_core\\core.pyx", line 1387, in cupy._core.core._ndarray_base.__mul__
+  File "cupy\\_core\\_kernel.pyx", line 1374, in cupy._core._kernel.ufunc.__call__
+  File "cupy\\_core\\_kernel.pyx", line 1401, in cupy._core._kernel.ufunc._get_ufunc_kernel
+  File "cupy\\_core\\_kernel.pyx", line 1082, in cupy._core._kernel._get_ufunc_kernel
+  File "cupy\\_core\\_kernel.pyx", line 94, in cupy._core._kernel._get_simple_elementwise_kernel
+  File "cupy\\_core\\_kernel.pyx", line 82, in cupy._core._kernel._get_simple_elementwise_kernel_from_code
+  File "cupy\\_core\\core.pyx", line 2377, in cupy._core.core.compile_with_cache
+  File "C:\Users\����\AppData\Local\Temp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 536, in _compile_module_with_cache
+    return _compile_with_cache_cuda(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\����\AppData\Local\Temp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 616, in _compile_with_cache_cuda
+    ptx, mapping = compile_using_nvrtc(
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\����\AppData\Local\Temp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 370, in compile_using_nvrtc
+    return _compile(source, options, cu_path,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\����\AppData\Local\Temp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 354, in _compile
+    compiled_obj, mapping = prog.compile(options, log_stream)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\����\AppData\Local\Temp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 750, in compile
+    raise CompileException(log, self.src, self.name, options,
+cupy.cuda.compiler.CompileException: Catastrophic error: cannot open source file "C:\Users\刘畅\AppData\Local\Temp\tmpoe2fnnm7\2e75a7e3b1c1c0be26e00920044fc879ca6fcbfc.cubin.cu"
+
+1 catastrophic error detected in the compilation of "C:\Users\����\AppData\Local\Temp\tmpoe2fnnm7\2e75a7e3b1c1c0be26e00920044fc879ca6fcbfc.cubin.cu".
+Compilation terminated.
+
+Aligned 115 raw ADC files
+Traceback (most recent call last):
+  File "E:\GerafSugarCudaTmp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 731, in compile
+    nvrtc.compileProgram(self.ptr, options)
+  File "cupy_backends\\cuda\\libs\\nvrtc.pyx", line 125, in cupy_backends.cuda.libs.nvrtc.compileProgram
+  File "cupy_backends\\cuda\\libs\\nvrtc.pyx", line 138, in cupy_backends.cuda.libs.nvrtc.compileProgram
+  File "cupy_backends\\cuda\\libs\\nvrtc.pyx", line 53, in cupy_backends.cuda.libs.nvrtc.check_status
+cupy_backends.cuda.libs.nvrtc.NVRTCError: NVRTC_ERROR_COMPILATION (6)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "GeRaF-SENS/tools/geraf_sugar_box_input.py", line 261, in <module>
+    main()
+  File "GeRaF-SENS/tools/geraf_sugar_box_input.py", line 225, in main
+    volume = sar_volume(args.mmnorm, axes, tx, offsets, real, imag, parameters, args.batch_chirps)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "GeRaF-SENS/tools/geraf_sugar_box_input.py", line 137, in sar_volume
+    kernel(((len(result) + 255) // 256,), (256,), (out_r, out_i, *grid, positions, re, im, offsets_gpu,
+  File "cupy\\_core\\raw.pyx", line 93, in cupy._core.raw.RawKernel.__call__
+  File "cupy\\_core\\raw.pyx", line 100, in cupy._core.raw.RawKernel.kernel.__get__
+  File "cupy\\_core\\raw.pyx", line 117, in cupy._core.raw.RawKernel._kernel
+  File "cupy\\_util.pyx", line 67, in cupy._util.memoize.decorator.ret
+  File "cupy\\_core\\raw.pyx", line 538, in cupy._core.raw._get_raw_module
+  File "cupy\\_core\\core.pyx", line 2359, in cupy._core.core.compile_with_cache
+  File "cupy\\_core\\core.pyx", line 2377, in cupy._core.core.compile_with_cache
+  File "E:\GerafSugarCudaTmp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 536, in _compile_module_with_cache
+    return _compile_with_cache_cuda(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\GerafSugarCudaTmp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 616, in _compile_with_cache_cuda
+    ptx, mapping = compile_using_nvrtc(
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "E:\GerafSugarCudaTmp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 370, in compile_using_nvrtc
+    return _compile(source, options, cu_path,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\GerafSugarCudaTmp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 354, in _compile
+    compiled_obj, mapping = prog.compile(options, log_stream)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\GerafSugarCudaTmp\geraf-sugar-cupy\cupy\cuda\compiler.py", line 750, in compile
+    raise CompileException(log, self.src, self.name, options,
+cupy.cuda.compiler.CompileException: E:\GerafSugarCudaTmp\tmpp_imck93\3a880d6dbc26f92bf4c5f520104d4770476a0c7e.cubin.cu(65): error: identifier "uint" is undefined
+      for (uint i = 0; i < NUM_ANTENNAS; i++) {
+           ^
+
+E:\GerafSugarCudaTmp\tmpp_imck93\3a880d6dbc26f92bf4c5f520104d4770476a0c7e.cubin.cu(102): error: namespace "std" has no member "cos"
+              float real_phase = std::cos(-2 * pi * distance / wavelength);
+                                      ^
+
+E:\GerafSugarCudaTmp\tmpp_imck93\3a880d6dbc26f92bf4c5f520104d4770476a0c7e.cubin.cu(103): error: namespace "std" has no member "sin"
+              float imag_phase = std::sin(-2 * pi * distance / wavelength);
+                                      ^
+
+E:\GerafSugarCudaTmp\tmpp_imck93\3a880d6dbc26f92bf4c5f520104d4770476a0c7e.cubin.cu(108): error: identifier "uint" is undefined
+              for (uint j = 0; j < SAMPLES_PER_MEAS; j++) {
+                   ^
+
+E:\GerafSugarCudaTmp\tmpp_imck93\3a880d6dbc26f92bf4c5f520104d4770476a0c7e.cubin.cu(112): error: namespace "std" has no member "cos"
+                  float real_phase = std::cos(-2 * pi * distance / wavelength + -2 * pi * distance * j * slope / SPEED_LIGHT);
+                                          ^
+
+E:\GerafSugarCudaTmp\tmpp_imck93\3a880d6dbc26f92bf4c5f520104d4770476a0c7e.cubin.cu(113): error: namespace "std" has no member "sin"
+                  float imag_phase = std::sin(-2 * pi * distance / wavelength + -2 * pi * distance * j * slope / SPEED_LIGHT);
+                                          ^
+
+6 errors detected in the compilation of "E:\GerafSugarCudaTmp\tmpp_imck93\3a880d6dbc26f92bf4c5f520104d4770476a0c7e.cubin.cu".
+
+Aligned 115 raw ADC files
+Backprojected 1536/56385 chirps onto (49, 49, 49)
+Backprojected 6144/56385 chirps onto (49, 49, 49)
+Backprojected 12288/56385 chirps onto (49, 49, 49)
+Backprojected 18432/56385 chirps onto (49, 49, 49)
+Backprojected 24576/56385 chirps onto (49, 49, 49)
+Backprojected 30720/56385 chirps onto (49, 49, 49)
+Backprojected 36864/56385 chirps onto (49, 49, 49)
+Backprojected 43008/56385 chirps onto (49, 49, 49)
+Backprojected 49152/56385 chirps onto (49, 49, 49)
+Backprojected 55296/56385 chirps onto (49, 49, 49)
+Backprojected 56385/56385 chirps onto (49, 49, 49)
+{
+  "object_name": "004_sugar_box_los",
+  "frame_count": 1,
+  "sample_cfg": {
+    "bound": [
+      0.06,
+      0.3,
+      0.125,
+      0.365,
+      -0.54,
+      -0.3
+    ],
+    "radius": 0.12,
+    "mf_res": [
+      0.005,
+      0.005,
+      0.005
+    ]
+  },
+  "radar_cfg": {
+    "numADCSample": 512,
+    "adcSampleRate": 10000000,
+    "sub_adc": 1,
+    "fc_start": 775.001,
+    "As_sci": 586116.0,
+    "trans_power": 1.0
+  },
+  "coordinate_frame": "MITO Experiment 2 radar frame",
+  "raw_files": 115,
+  "chirps": 56385,
+  "adc_rows": 225540,
+  "optical_points": 15184,
+  "grid": [
+    49,
+    49,
+    49
+  ],
+  "rx_offsets_mm": [
+    [
+      -10.802427291870117,
+      0.0,
+      0.0
+    ],
+    [
+      -8.868284225463867,
+      0.0,
+      0.0
+    ],
+    [
+      -6.934142112731934,
+      0.0,
+      0.0
+    ],
+    [
+      -5.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "max_virtual_phase_center_offset_mm": 5.401213645935059,
+  "path_offset_m": 0.15,
+  "wavelength_mm": 3.8682847893099495,
+  "original_pose_count": 56385,
+  "max_difference_to_original_pose_mm": 531.224999411737,
+  "normalization": "sum of complex returns divided by number of selected TX poses",
+  "mf_method": "MITO 4096-point range FFT, floor-bin lookup and coherent carrier backprojection",
+  "metrics": {
+    "mf_peak_mm": [
+      175.0,
+      305.0,
+      -400.0
+    ],
+    "published_mf_resampled_peak_mm": [
+      175.0,
+      305.0,
+      -400.0
+    ],
+    "peak_position_difference_mm": 0.0,
+    "mf_peak_to_optical_mm": 8.674378065002712,
+    "published_peak_to_optical_mm": 8.674378065002712,
+    "amplitude_pearson": 0.9842998262984048,
+    "optical_median_amplitude_fraction_of_peak": 0.49284863986595223,
+    "optical_fraction_above_volume_quantiles": {
+      "p50": 1.0,
+      "p90": 0.9753688092729189,
+      "p95": 0.824222866174921
+    }
+  }
+}

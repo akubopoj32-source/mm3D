@@ -1,0 +1,68 @@
+E:\DeskTop\���ײ���ά�ؽ�����\_tools\geraf-local-cuda\packages\torch\nn\utils\weight_norm.py:134: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+
+0_0_0:   0%|          | 0/2 [00:00<?, ?it/s]E:\DeskTop\���ײ���ά�ؽ�����\_tools\geraf-local-cuda\packages\torch\autograd\graph.py:769: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\cuda\CublasHandlePool.cpp:135.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+
+0_0_0:  50%|����������     | 1/2 [00:00<00:00,  3.76it/s]
+0_0_0: 100%|��������������������| 2/2 [00:00<00:00,  7.12it/s]
+{"step": 1, "loss": 1.188869833946228, "retained_fraction": 1.0}
+
+1_45_0:   0%|          | 0/2 [00:00<?, ?it/s]
+1_45_0: 100%|��������������������| 2/2 [00:00<00:00, 72.71it/s]
+
+2_90_0:   0%|          | 0/2 [00:00<?, ?it/s]
+2_90_0: 100%|��������������������| 2/2 [00:00<00:00, 39.05it/s]
+
+3_135_0:   0%|          | 0/2 [00:00<?, ?it/s]
+3_135_0: 100%|��������������������| 2/2 [00:00<00:00, 78.39it/s]
+
+4_180_0:   0%|          | 0/2 [00:00<?, ?it/s]
+4_180_0: 100%|��������������������| 2/2 [00:00<00:00, 63.46it/s]
+
+5_225_0:   0%|          | 0/2 [00:00<?, ?it/s]
+5_225_0: 100%|��������������������| 2/2 [00:00<00:00, 63.41it/s]
+
+6_270_0:   0%|          | 0/2 [00:00<?, ?it/s]
+6_270_0: 100%|��������������������| 2/2 [00:00<00:00, 71.31it/s]
+
+7_315_0:   0%|          | 0/2 [00:00<?, ?it/s]
+7_315_0: 100%|��������������������| 2/2 [00:00<00:00, 60.61it/s]
+{"step": 100, "loss": 0.44817405939102173, "retained_fraction": 0.9764698209802067}
+{"step": 200, "loss": 0.44817909598350525, "retained_fraction": 0.9798706553375882}
+{"step": 300, "loss": 0.3079735040664673, "retained_fraction": 0.9768868991681459}
+{"step": 400, "loss": 0.49905577301979065, "retained_fraction": 0.9719321883497458}
+{"step": 500, "loss": 0.369767963886261, "retained_fraction": 0.9706174765996645}
+{"step": 600, "loss": 0.137307807803154, "retained_fraction": 0.9683858368374957}
+{"step": 700, "loss": 0.45552101731300354, "retained_fraction": 0.9645085730697073}
+{"step": 800, "loss": 0.8827566504478455, "retained_fraction": 0.9633912405626393}
+{"step": 900, "loss": 0.30871424078941345, "retained_fraction": 0.9617621416334103}
+{"step": 1000, "loss": 0.6661328673362732, "retained_fraction": 0.9602351839896286}
+{"step": 1100, "loss": 0.213618203997612, "retained_fraction": 0.9560673789827385}
+{"step": 1200, "loss": 0.46988925337791443, "retained_fraction": 0.9540142823873048}
+{"step": 1300, "loss": 0.19935342669487, "retained_fraction": 0.9529803835886154}
+{"step": 1400, "loss": 0.4045056998729706, "retained_fraction": 0.9521949363121488}
+{"step": 1500, "loss": 0.5690862536430359, "retained_fraction": 0.9515101338675149}
+{"step": 1600, "loss": 0.2869206666946411, "retained_fraction": 0.9509511229450223}
+{"step": 1700, "loss": 0.5046359300613403, "retained_fraction": 0.9500375453953598}
+{"step": 1800, "loss": 0.7405412793159485, "retained_fraction": 0.9495057231200554}
+{"step": 1900, "loss": 0.3472440838813782, "retained_fraction": 0.9486688865638933}
+{"step": 2000, "loss": 0.6095756888389587, "retained_fraction": 0.9479417925580287}
+{"step": 2100, "loss": 0.2633189558982849, "retained_fraction": 0.9468327441755164}
+{"step": 2200, "loss": 0.5552613139152527, "retained_fraction": 0.9462618147377859}
+{"step": 2300, "loss": 0.2800954282283783, "retained_fraction": 0.9455107168590198}
+{"step": 2400, "loss": 0.558463990688324, "retained_fraction": 0.944908172576717}
+E:\DeskTop\���ײ���ά�ؽ�����\_tools\geraf-local-cuda\packages\torch\nn\utils\weight_norm.py:134: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+ 50%|����������     | 1/2 [00:00<00:00,  9.56it/s]
+100%|��������������������| 2/2 [00:00<00:00, 12.94it/s]
+Traceback (most recent call last):
+  File "E:\DeskTop\���ײ���ά�ؽ�����\_tools\geraf-local-cuda\GeRaF-5090\tools\geraf1_offcenter.py", line 261, in <module>
+    main()
+  File "E:\DeskTop\���ײ���ά�ؽ�����\_tools\geraf-local-cuda\GeRaF-5090\tools\geraf1_offcenter.py", line 254, in main
+    plot_comparison(args.out, report["metrics"])
+  File "E:\DeskTop\���ײ���ά�ؽ�����\_tools\geraf-local-cuda\GeRaF-5090\tools\geraf1_offcenter.py", line 194, in plot_comparison
+    from plot_rf_comparison import REFERENCE, add_reference_rings, add_surface, load_mesh, plt
+ModuleNotFoundError: No module named 'plot_rf_comparison'
